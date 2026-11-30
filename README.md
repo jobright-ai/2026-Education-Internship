@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[IMC Trading](https://www.imc.com/us/imc-investments/)** | **[Quantitative Trader Intern - Summer 2027](https://jobright.ai/jobs/info/6a4556f80dd56c76cc2f316a?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Nov 30 |
 | **[University of Alabama at Birmingham](http://www.uab.edu/)** | **[Graduate Internship (Group Practice - Cooper Green - Summer 2027)](https://jobright.ai/jobs/info/6b0d26744ecd54c2a7ec76db?utm_campaign=1057&utm_source=git)** | Greater Birmingham, Alabama Area | On Site | Nov 29 |
 | **[Jackson EMC](https://www.jacksonemc.com/)** | **[JEMC Foundation Intern (College)](https://jobright.ai/jobs/info/6b0d1eb4621caf01dbd9b0b8?utm_campaign=1057&utm_source=git)** | Jefferson, GA, United States | On Site | Nov 29 |
 | **[SeaWorld Parks & Entertainment](https://unitedparks.com/)** | **[Summer Internship - Education](https://jobright.ai/jobs/info/6b0d1cf073801517ffcc3d26?utm_campaign=1057&utm_source=git)** | Orlando, Florida, United States | On Site | Nov 29 |
@@ -85,7 +86,7 @@ For a complete list, click the following sortable link below:
 | **[BGE, Inc.](https://browngay.com)** | **[FORT WORTH - Transportation, Internship](https://jobright.ai/jobs/info/6ab64ded634ec6aa7c0d265d?utm_campaign=1057&utm_source=git)** | Fort Worth, TX, United States | On Site | Nov 28 |
 | ↳ | **[Frisco, Transportation, Internship](https://jobright.ai/jobs/info/6a9a1aa51388387060592744?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Future Finance Leaders Program - Summer 2027 Intern (U.S. Person Required)](https://jobright.ai/jobs/info/6a989943c8ed473c5c7650b6?utm_campaign=1057&utm_source=git)** | United States | Remote | Nov 28 |
-| **[BGE, Inc.](https://browngay.com)** | **[HOUSTON - Transportation, Internship](https://jobright.ai/jobs/info/6a99f6dc551435518ebf2487?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Nov 28 |
+| **[BGE, Inc.](https://browngay.com)** | **[HOUSTON - Transportation, Internship](https://jobright.ai/jobs/info/6a99f708551435518ebf24b5?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Nov 28 |
 | **[Zoox](https://www.zoox.com/)** | **[MBA Program Manager Intern [Summer 2027]](https://jobright.ai/jobs/info/6aee6ae2bd2f33eea72dbfe5?utm_campaign=1057&utm_source=git)** | Foster City, CA, United States | Hybrid | Nov 28 |
 | **[BGE, Inc.](https://browngay.com)** | **[NORTH AUSTIN - Transportation, Internship](https://jobright.ai/jobs/info/6a99c613040e5c3d07598bb6?utm_campaign=1057&utm_source=git)** | Austin, TX, United States | On Site | Nov 28 |
 | ↳ | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6a9a196890a313642c654754?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
@@ -102,8 +103,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027- Indigenous Student Internship, North Western Ontario](https://jobright.ai/jobs/info/6b0a441c62c6023db3023de7?utm_campaign=1057&utm_source=git)** | Thunder Bay, ON, Canada | On Site | Nov 27 |
 | ↳ | **[Summer 2027- Indigenous Student Internship, New Brunswick](https://jobright.ai/jobs/info/6b0a43f262c6023db3023de1?utm_campaign=1057&utm_source=git)** | Moncton, NB, Canada | On Site | Nov 27 |
 | ↳ | **[Summer 2027- Indigenous Student Internship, Manitoba](https://jobright.ai/jobs/info/6b0a4409aaf0c31c7c971572?utm_campaign=1057&utm_source=git)** | Winnipeg, MB, Canada | On Site | Nov 27 |
-| ↳ | **[Summer 2027- Indigenous Student Internship, Prince Edward Island](https://jobright.ai/jobs/info/6b0a43f70dcf7f64923b68e7?utm_campaign=1057&utm_source=git)** | Charlottetown, Prince Edward Island, Canada | On Site | Nov 27 |
 | ↳ | **[Summer 2027- Indigenous Student Internship, Nova Scotia](https://jobright.ai/jobs/info/6b0a43f4aaf0c31c7c97156e?utm_campaign=1057&utm_source=git)** | Cape Breton, Nova Scotia, Canada | On Site | Nov 27 |
+| ↳ | **[Summer 2027- Indigenous Student Internship, Prince Edward Island](https://jobright.ai/jobs/info/6b0a43f70dcf7f64923b68e7?utm_campaign=1057&utm_source=git)** | Charlottetown, Prince Edward Island, Canada | On Site | Nov 27 |
 | **[Columbus Zoo and Aquarium](https://columbuszoo.org/)** | **[Animal Care Behavioral Observation Internship - Summer 2027](https://jobright.ai/jobs/info/6ac02036064da25272e07f69?utm_campaign=1057&utm_source=git)** | Powell, OH, United States | On Site | Nov 27 |
 | **[PT Indorama Petrochemical](http://www.indoramaventures.com)** | **[People Enablement & Digitization Intern 2027 Job Details / Indorama Ventures](https://jobright.ai/jobs/info/6b0d023aa9b4e3977418d59c?utm_campaign=1057&utm_source=git)** | Hilton Head Island, SC, United States | On Site | Nov 27 |
 | **[DASH Sports](http://dashperformance.org)** | **[DASH Sports Summer Youth Sports Internship](https://jobright.ai/jobs/info/6b07952abdbb485d4ec688d3?utm_campaign=1057&utm_source=git)** | Farmington, MN, United States | Hybrid | Nov 27 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[2027 Summer Internship - Construction Management (Northern California)](https://jobright.ai/jobs/info/6ab16dfdd43eb922ca0bec63?utm_campaign=1057&utm_source=git)** | Concord, CA, United States | On Site | Nov 26 |
 | **[Amgen](http://www.amgen.com)** | **[Grad Intern - Global Medical Program Management (Summer 2027)](https://jobright.ai/jobs/info/6b04868b566251ad7b862ccc?utm_campaign=1057&utm_source=git)** | United States | Remote | Nov 26 |
 | **[International Rescue Committee](http://www.rescue.org)** | **[Spring 2027 Workplace Literacy (WPL) Adult Education Intern - UNPAID](https://jobright.ai/jobs/info/6b00ccbddf73191d2e6aec55?utm_campaign=1057&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 26 |
-| ↳ | **[Spring 2027: IRC San Diego - Women's Resilience Center Intern (Unpaid)](https://jobright.ai/jobs/info/6b00cd00df73191d2e6aecd6?utm_campaign=1057&utm_source=git)** | El Cajon, CA, United States | On Site | Nov 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
