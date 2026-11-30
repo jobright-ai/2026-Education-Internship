@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[University of Alabama at Birmingham](http://www.uab.edu/)** | **[Graduate Internship (Group Practice - Cooper Green - Summer 2027)](https://jobright.ai/jobs/info/6b0d26744ecd54c2a7ec76db?utm_campaign=1057&utm_source=git)** | Greater Birmingham, Alabama Area | On Site | Nov 29 |
 | **[Jackson EMC](https://www.jacksonemc.com/)** | **[JEMC Foundation Intern (College)](https://jobright.ai/jobs/info/6b0d1eb4621caf01dbd9b0b8?utm_campaign=1057&utm_source=git)** | Jefferson, GA, United States | On Site | Nov 29 |
 | **[SeaWorld Parks & Entertainment](https://unitedparks.com/)** | **[Summer Internship - Education](https://jobright.ai/jobs/info/6b0d1cf073801517ffcc3d26?utm_campaign=1057&utm_source=git)** | Orlando, Florida, United States | On Site | Nov 29 |
 | **[Cherry Creek School District](https://www.cherrycreekschools.org/)** | **[Speech Language Intern - District Wide](https://jobright.ai/jobs/info/6b04db3613646880439e5efb?utm_campaign=1057&utm_source=git)** | Denver, CO, United States | On Site | Nov 29 |
@@ -68,7 +69,7 @@ For a complete list, click the following sortable link below:
 | **[BGE, Inc.](https://browngay.com)** | **[HOUSTON - Transportation, Internship](https://jobright.ai/jobs/info/6a99f779551435518ebf24d4?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Nov 29 |
 | ↳ | **[Frisco, Transportation, Internship](https://jobright.ai/jobs/info/6a9a1a6c90a313642c65476a?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Nov 29 |
 | ↳ | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6ab6574f9d4843569fe4d4e5?utm_campaign=1057&utm_source=git)** | Dallas, TX, United States | On Site | Nov 29 |
-| ↳ | **[FORT WORTH - Transportation, Internship](https://jobright.ai/jobs/info/6a9a19ae551435518ebf2f93?utm_campaign=1057&utm_source=git)** | Fort Worth, TX, United States | On Site | Nov 29 |
+| ↳ | **[FORT WORTH - Transportation, Internship](https://jobright.ai/jobs/info/6a9a1969ad752e2ad5503c4d?utm_campaign=1057&utm_source=git)** | Fort Worth, TX, United States | On Site | Nov 29 |
 | **[MedPro Group](https://www.medpro.com/)** | **[Intern - Learning & Development (L&D Partner)](https://jobright.ai/jobs/info/6ad284405290d4375c453753?utm_campaign=1057&utm_source=git)** | Fort Wayne, IN, United States | Hybrid | Nov 29 |
 | **[United Way of the Greater Lehigh Valley](https://www.unitedwayglv.org/)** | **[Community Schools Intern](https://jobright.ai/jobs/info/6b0c98e04f5bb7ef3fe18b07?utm_campaign=1057&utm_source=git)** | Allentown, PA, United States | On Site | Nov 28 |
 | **[Menards](https://www.menards.com)** | **[Management Internship](https://jobright.ai/jobs/info/6b0430f8a72582cade08bdd8?utm_campaign=1057&utm_source=git)** | Columbus, OH, United States | On Site | Nov 28 |
@@ -87,7 +88,7 @@ For a complete list, click the following sortable link below:
 | **[BGE, Inc.](https://browngay.com)** | **[HOUSTON - Transportation, Internship](https://jobright.ai/jobs/info/6a99f6dc551435518ebf2487?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Nov 28 |
 | **[Zoox](https://www.zoox.com/)** | **[MBA Program Manager Intern [Summer 2027]](https://jobright.ai/jobs/info/6aee6ae2bd2f33eea72dbfe5?utm_campaign=1057&utm_source=git)** | Foster City, CA, United States | Hybrid | Nov 28 |
 | **[BGE, Inc.](https://browngay.com)** | **[NORTH AUSTIN - Transportation, Internship](https://jobright.ai/jobs/info/6a99c613040e5c3d07598bb6?utm_campaign=1057&utm_source=git)** | Austin, TX, United States | On Site | Nov 28 |
-| ↳ | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6a9a18808a8b765bc55f7787?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
+| ↳ | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6a9a196890a313642c654754?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
 | **[Blue Cross Blue Shield of Michigan](http://www.bcbsm.com/)** | **[Intern (Summer 2027) - Learning and Development](https://jobright.ai/jobs/info/6ab5b0b5d85922de20ce31b7?utm_campaign=1057&utm_source=git)** | Detroit, MI, United States | Hybrid | Nov 28 |
 | **[Bobcat Company](https://www.bobcat.com)** | **[Program Management Student Experience - Spring 2027 Job Details / Doosan Corp](https://jobright.ai/jobs/info/6af904e7f015f35e7418cbb9?utm_campaign=1057&utm_source=git)** | West Fargo, ND, United States | On Site | Nov 28 |
 | **[Enterprise Mobility](https://www.enterprisemobility.com/)** | **[Fall/Winter Internship - Huntsville, AL](https://jobright.ai/jobs/info/6b0a989562c6023db3024645?utm_campaign=1057&utm_source=git)** | Huntsville, AL, United States | On Site | Nov 28 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Amgen](http://www.amgen.com)** | **[Grad Intern - Global Medical Program Management (Summer 2027)](https://jobright.ai/jobs/info/6b04868b566251ad7b862ccc?utm_campaign=1057&utm_source=git)** | United States | Remote | Nov 26 |
 | **[International Rescue Committee](http://www.rescue.org)** | **[Spring 2027 Workplace Literacy (WPL) Adult Education Intern - UNPAID](https://jobright.ai/jobs/info/6b00ccbddf73191d2e6aec55?utm_campaign=1057&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 26 |
 | ↳ | **[Spring 2027: IRC San Diego - Women's Resilience Center Intern (Unpaid)](https://jobright.ai/jobs/info/6b00cd00df73191d2e6aecd6?utm_campaign=1057&utm_source=git)** | El Cajon, CA, United States | On Site | Nov 26 |
-| **[PatientPoint®](http://patientpoint.com)** | **[Process Improvement & Training Intern](https://jobright.ai/jobs/info/6aeb452dfbe13dfb53df236a?utm_campaign=1057&utm_source=git)** | Cincinnati, OH, United States | On Site | Nov 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
