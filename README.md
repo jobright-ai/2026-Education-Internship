@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[JAARS, Inc.](https://www.jaars.org/)** | **[JAARS MK Care and Training Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d96b14ecd54c2a7ec8bb7?utm_campaign=1057&utm_source=git)** | Waxhaw, North Carolina, United States | On Site | Nov 30 |
+| **[Lettuce Entertain You Restaurants](http://www.leye.com/)** | **[Summer 2027 Information Technology - Lettuce Corporate Internship](https://jobright.ai/jobs/info/6b0d906239539c788e6d9ccb?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Nov 30 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[LTE Intern - Literacy Mentor](https://jobright.ai/jobs/info/6b0d88d939539c788e6d99f0?utm_campaign=1057&utm_source=git)** | Madison, WI, United States | On Site | Nov 30 |
 | **[JAARS, Inc.](https://www.jaars.org/)** | **[JAARS Helicopter Training Admin Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d88c539539c788e6d99e7?utm_campaign=1057&utm_source=git)** | Waxhaw, NC, United States | On Site | Nov 30 |
 | ↳ | **[JAARS Aviation Training Admin Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d88b8621caf01dbd9c138?utm_campaign=1057&utm_source=git)** | Waxhaw, North Carolina, United States | On Site | Nov 30 |
@@ -92,7 +94,7 @@ For a complete list, click the following sortable link below:
 | **[BGE, Inc.](https://browngay.com)** | **[FORT WORTH - Transportation, Internship](https://jobright.ai/jobs/info/6ab64ded634ec6aa7c0d265d?utm_campaign=1057&utm_source=git)** | Fort Worth, TX, United States | On Site | Nov 28 |
 | ↳ | **[Frisco, Transportation, Internship](https://jobright.ai/jobs/info/6a9a1aa51388387060592744?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Future Finance Leaders Program - Summer 2027 Intern (U.S. Person Required)](https://jobright.ai/jobs/info/6a989943c8ed473c5c7650b6?utm_campaign=1057&utm_source=git)** | United States | Remote | Nov 28 |
-| **[BGE, Inc.](https://browngay.com)** | **[HOUSTON - Transportation, Internship](https://jobright.ai/jobs/info/6a99f708551435518ebf24b5?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Nov 28 |
+| **[BGE, Inc.](https://browngay.com)** | **[HOUSTON - Transportation, Internship](https://jobright.ai/jobs/info/6a99f6dc551435518ebf2487?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Nov 28 |
 | **[Zoox](https://www.zoox.com/)** | **[MBA Program Manager Intern [Summer 2027]](https://jobright.ai/jobs/info/6aee6ae2bd2f33eea72dbfe5?utm_campaign=1057&utm_source=git)** | Foster City, CA, United States | Hybrid | Nov 28 |
 | **[BGE, Inc.](https://browngay.com)** | **[NORTH AUSTIN - Transportation, Internship](https://jobright.ai/jobs/info/6a99c613040e5c3d07598bb6?utm_campaign=1057&utm_source=git)** | Austin, TX, United States | On Site | Nov 28 |
 | ↳ | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6a9a18808a8b765bc55f7787?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Nov 28 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[AMERICAN SYSTEMS](http://www.americansystems.com/)** | **[SkillBridge Navy Maintenance University Instructor (Transitioning Military)](https://jobright.ai/jobs/info/6a50e7598d7d3e6cf1cbd40a?utm_campaign=1057&utm_source=git)** | Norfolk, VA, United States | On Site | Nov 26 |
 | **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Enterprise Learning & Change Management](https://jobright.ai/jobs/info/6acfdb50c9f40bec907fe7eb?utm_campaign=1057&utm_source=git)** | Wilmington, DE, United States | On Site | Nov 26 |
 | **[ATI](http://www.atimaterials.com)** | **[Manufacturing Learning & Development Intern – Technical Documentation -Summer 2027 Internship](https://jobright.ai/jobs/info/6b0831a303dd5bd15ba46a88?utm_campaign=1057&utm_source=git)** | Cudahy, WI, United States | On Site | Nov 26 |
-| **[Rosendin](https://www.rosendin.com)** | **[2027 Summer Internship - Construction Management (Texas)](https://jobright.ai/jobs/info/6ab16dff191d8c340dbda965?utm_campaign=1057&utm_source=git)** | Coppell, TX, United States | On Site | Nov 26 |
-| **[EveryMind.](https://www.every-mind.org)** | **[Spring Family Case Management Intern (Bilingual Required)](https://jobright.ai/jobs/info/6a988c3cc8ed473c5c764b71?utm_campaign=1057&utm_source=git)** | Rockville, MD, United States | On Site | Nov 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
