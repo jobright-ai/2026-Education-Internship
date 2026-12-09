@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Education Through Music](https://etmonline.org)** | **[Music Teacher Intern](https://jobright.ai/jobs/info/6b1882806e492f1d10aaa24f?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | **[PNC](http://www.pnc.com)** | **[Asset Management Group Undergraduate Intern](https://jobright.ai/jobs/info/6b1881b89ba6f7c1231d5eda?utm_campaign=1057&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 08 |
 | **[HII](https://hii.com)** | **[DESIGNER SKILLBRIDGE INTERN Job Details / Huntington Ingalls](https://jobright.ai/jobs/info/6aee0a99c7498922fe0c739f?utm_campaign=1057&utm_source=git)** | Newport News, VA, United States | On Site | Dec 08 |
 | **[Tufts Medicine](https://www.tuftsmedicine.org)** | **[Intern, Student Co-Op (PFT)](https://jobright.ai/jobs/info/6b1892cc2577beec1bc186a6?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
@@ -77,7 +78,6 @@ For a complete list, click the following sortable link below:
 | **[Association of African-American Financial Advisors](https://www.aaafainc.com/)** | **[Micro-Internship (Unpaid) Undergrad Students Only](https://jobright.ai/jobs/info/6b17094fbacfefb9f725ba52?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 08 |
 | **[Sealaska](http://www.sealaska.com/)** | **[Healthcare Administration Intern (SEARHC) - Summer 2027](https://jobright.ai/jobs/info/6b18885a125a56f8b6ca42e5?utm_campaign=1057&utm_source=git)** | Juneau, AK, United States | On Site | Dec 08 |
 | **[Cedars-Sinai](https://www.cedars-sinai.org)** | **[Research Intern (Academic Credit) - Department of Medicine - Per Diem (On-site)](https://jobright.ai/jobs/info/6b187ec3a54f2b9c74e67fd5?utm_campaign=1057&utm_source=git)** | Los Angeles, California, United States | On Site | Dec 08 |
-| **[Education Through Music](https://etmonline.org)** | **[Music Teacher Intern](https://jobright.ai/jobs/info/6b1882806e492f1d10aaa24f?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | **[GoFundMe](http://www.gofundme.com)** | **[College Athlete Engagement Intern, Summer 2027](https://jobright.ai/jobs/info/6b05ebef3e56157448ed1da1?utm_campaign=1057&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 08 |
 | **[Felix Construction Company](https://www.felixconstruction.com)** | **[Learning & Development Intern](https://jobright.ai/jobs/info/6b1869809ba6f7c1231d4f87?utm_campaign=1057&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 08 |
 | **[Vanderbilt Mortgage and Finance, Inc](https://www.vmf.com)** | **[Bilingual Originations Internship - Greensboro, NC](https://jobright.ai/jobs/info/6b1319ad27e95e21ac716da3?utm_campaign=1057&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 08 |
@@ -92,7 +92,6 @@ For a complete list, click the following sortable link below:
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[Art Bridges Summer 2027 Impact & Awards Systems Internship ](https://jobright.ai/jobs/info/6aff2a6672b9be368528eff4?utm_campaign=1057&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 08 |
 | ↳ | **[Art Bridges Academic Year 2027-28 Funding & Awards Internship](https://jobright.ai/jobs/info/6aff2a441c42ea8f6b9fdc52?utm_campaign=1057&utm_source=git)** | Bentonville, AR, United States | Hybrid | Dec 08 |
 | **[Mayo Clinic](https://www.mayoclinic.org)** | **[Facilities Intern](https://jobright.ai/jobs/info/6b181f4bd3076a5cf9a9f967?utm_campaign=1057&utm_source=git)** | Rochester, MN, United States | On Site | Dec 08 |
-| **[Fayetteville State University](http://www.uncfsu.edu/)** | **[Student Psychology Laboratory Intern](https://jobright.ai/jobs/info/6b183ff52577beec1bc14fb0?utm_campaign=1057&utm_source=git)** | Fayetteville, NC, United States | On Site | Dec 08 |
 | **[California State University, Bakersfield](https://www.csub.edu/)** | **[Internship, Employer Engagement & Student Professional Development Coordinator](https://jobright.ai/jobs/info/6aa8a97b63bfd4581d7e912e?utm_campaign=1057&utm_source=git)** | Kern County, CA, United States | On Site | Dec 08 |
 | **[Electronic Imaging Materials, Inc.](https://barcode-labels.com/)** | **[Work Instruction Intern](https://jobright.ai/jobs/info/6b1835536e492f1d10aa6ca2?utm_campaign=1057&utm_source=git)** | Keene, NH, United States | On Site | Dec 08 |
 | **[BrilliaCore](https://www.linkedin.com/company/102371702)** | **[Internal Communications Intern](https://jobright.ai/jobs/info/6b18324bf28a70c9094962ae?utm_campaign=1057&utm_source=git)** | Andover, MA, United States | On Site | Dec 08 |
@@ -146,9 +145,9 @@ For a complete list, click the following sortable link below:
 | **[NC Office of State Human Resources](https://oshr.nc.gov/)** | **[Education Intern](https://jobright.ai/jobs/info/6b16f3710e5f00f17d069521?utm_campaign=1057&utm_source=git)** | Dare County, North Carolina, United States | On Site | Dec 07 |
 | **[Michael Kors](https://www.michaelkors.com/)** | **[2027 Capri Holdings Summer Corporate Internship Program – Finance](https://jobright.ai/jobs/info/6af1de180cb834dad9320bc5?utm_campaign=1057&utm_source=git)** | New York, NY, United States | Hybrid | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Summer Camp & Family Programs Intern](https://jobright.ai/jobs/info/6b16d4d01b008128d0cd2c1f?utm_campaign=1057&utm_source=git)** | Dare County, NC, United States | On Site | Dec 07 |
+| ↳ | **[Conservation Education and Communications Intern](https://jobright.ai/jobs/info/6b16f3a8de7588c096cadf39?utm_campaign=1057&utm_source=git)** | Wake County, North Carolina, United States | Hybrid | Dec 07 |
 | ↳ | **[Horticulture Design and Education Intern](https://jobright.ai/jobs/info/6b16f39c846376c5e53c6706?utm_campaign=1057&utm_source=git)** | Johnston County, North Carolina, United States | Hybrid | Dec 07 |
 | ↳ | **[Investigate Lab Summer Internship](https://jobright.ai/jobs/info/6b16f3a1de7588c096cadf1c?utm_campaign=1057&utm_source=git)** | North Carolina, United States | On Site | Dec 07 |
-| ↳ | **[Conservation Education and Communications Intern](https://jobright.ai/jobs/info/6b16f3a8de7588c096cadf39?utm_campaign=1057&utm_source=git)** | Wake County, North Carolina, United States | Hybrid | Dec 07 |
 | ↳ | **[Environmental Education and Communications Intern](https://jobright.ai/jobs/info/6b16d4ce9f42096f7bd8f3cf?utm_campaign=1057&utm_source=git)** | Raleigh, NC, United States | Hybrid | Dec 07 |
 | ↳ | **[Camp Fun and Logistics Internship](https://jobright.ai/jobs/info/6b16d4e76bbb371406baa90e?utm_campaign=1057&utm_source=git)** | North Carolina, United States | On Site | Dec 07 |
 | ↳ | **[Volunteer Services Associate Intern](https://jobright.ai/jobs/info/6b16d4fb1b008128d0cd2c4a?utm_campaign=1057&utm_source=git)** | Dare County, NC, United States | Hybrid | Dec 07 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Council Advisors](https://counciladvisors.com/)** | **[HLG 2027 Summer Associate Program: DC](https://jobright.ai/jobs/info/6b16d9d91b008128d0cd2ec3?utm_campaign=1057&utm_source=git)** | Washington, DC, United States | On Site | Dec 07 |
 | ↳ | **[HLG 2027 Summer Associate Program: Philadelphia](https://jobright.ai/jobs/info/6b16d977e00bdd25559389ec?utm_campaign=1057&utm_source=git)** | Wayne, PA, United States | On Site | Dec 07 |
 | **[Mayo Clinic](https://www.mayoclinic.org)** | **[HTM - Intern](https://jobright.ai/jobs/info/6b16d79c1b008128d0cd2d25?utm_campaign=1057&utm_source=git)** | Rochester, MN, United States | On Site | Dec 07 |
+| **[Mayo Clinic Healthcare London](https://mayoclinichealthcare.co.uk)** | **[HTM - Intern](https://jobright.ai/jobs/info/6b16f83ede7588c096cae3c7?utm_campaign=1057&utm_source=git)** | Rochester, MN, United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
