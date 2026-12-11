@@ -57,7 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Strive Solutions](strive-solutions.org)** | **[Learning & Development Intern](https://jobright.ai/jobs/info/6b1b6e0349662caa721b1aaf?utm_campaign=1057&utm_source=git)** | North Liberty, IA, United States | On Site | Dec 10 |
 | **[golden eyes project](https://www.goldeneyesproject.com)** | **[Initiative Development Intern](https://jobright.ai/jobs/info/6b1b5759b24cbc6d6832d4e1?utm_campaign=1057&utm_source=git)** | Navarre, FL, United States | Remote | Dec 10 |
+| **[Solenis](http://solenis.com/)** | **[Intern](https://jobright.ai/jobs/info/6b1b60a833da2cbc90ec7746?utm_campaign=1057&utm_source=git)** | Wisconsin, United States | Remote | Dec 10 |
 | **[Atlantic Health](http://www.atlantichealth.org)** | **[Data Management (Clinical Education) Intern](https://jobright.ai/jobs/info/6b1b2721b24cbc6d6832c88a?utm_campaign=1057&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 10 |
 | ↳ | **[Pediatric Orthopedic Intern](https://jobright.ai/jobs/info/6b1b0d29b24cbc6d6832be72?utm_campaign=1057&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 10 |
 | **[University of Oklahoma](http://www.ou.edu)** | **[(FWS) Girl Scouts - Spring & Summer Programs and Camp Intern (Spring)](https://jobright.ai/jobs/info/6b1b47cbb24cbc6d6832d2b9?utm_campaign=1057&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 10 |
@@ -121,13 +123,13 @@ For a complete list, click the following sortable link below:
 | ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT AGGREGATES](https://jobright.ai/jobs/info/6af54856cd7be4db20d8bc39?utm_campaign=1057&utm_source=git)** | Brooksville, FL, United States | On Site | Dec 10 |
 | **[Marsh McLennan](https://www.marshmclennan.com)** | **[Insurance Intern - Fargo, ND](https://jobright.ai/jobs/info/6afc88f363fb67454cf79728?utm_campaign=1057&utm_source=git)** | Fargo, ND, United States | On Site | Dec 10 |
 | **[Brighton Jones](http://brightonjones.com)** | **[Private Wealth Management Summer Internship (Scottsdale - June 2027 Start)](https://jobright.ai/jobs/info/6aa9d25028e24cb38513c810?utm_campaign=1057&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 10 |
-| **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140aab19a2251d9057f297?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac1c7d3e3ce93970c7bbfc?utm_campaign=1057&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aa9ce0728e24cb38513c5c8?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ada77e3753873e2040e?utm_campaign=1057&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac542c636cddf7396f3971?utm_campaign=1057&utm_source=git)** | Medley, FL, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aaaca434be87a72913a1614?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
+| **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aa9ce0728e24cb38513c5c8?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 10 |
 | ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ac277e3753873e2040a?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aaaca434be87a72913a1614?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6acc31a5002e496d4beee196?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac1c7d3e3ce93970c7bbfc?utm_campaign=1057&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac542c636cddf7396f3971?utm_campaign=1057&utm_source=git)** | Medley, FL, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ada77e3753873e2040e?utm_campaign=1057&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 10 |
 | **[Louisiana Public Health Institute](https://lphi.org)** | **[Clinical Transformation Intern](https://jobright.ai/jobs/info/6b1a8a0d5eb9f35750a96211?utm_campaign=1057&utm_source=git)** | New Orleans, LA, United States | Hybrid | Dec 10 |
 | **[Pentair](http://www.pentair.com)** | **[Engineering Leadership Development Internship Program – Summer 2027](https://jobright.ai/jobs/info/6a709fe0357dfc6ff2b39ddc?utm_campaign=1057&utm_source=git)** | Golden Valley, MN, United States | On Site | Dec 10 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Learning Solutions Intern](https://jobright.ai/jobs/info/6afe5e688cffea7c97c923bc?utm_campaign=1057&utm_source=git)** | Westminster, CO, United States | On Site | Dec 10 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[University of Virginia](https://parking.virginia.edu/)** | **[Student Engagement Graduate Intern - Federal Work Study Position (Student Wage)](https://jobright.ai/jobs/info/6b1b33e6c4310730532553f9?utm_campaign=1057&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 09 |
 | **[Truist](https://www.truist.com)** | **[2027 Truist Securities - Investment Banking - Summer Associate Program (MBA Internship)](https://jobright.ai/jobs/info/6b1b368c8bc4b81ca059fe9b?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[The Weitz Company](http://www.weitz.com)** | **[PE Internship - AZ](https://jobright.ai/jobs/info/6b1ab5578a4d453428afc893?utm_campaign=1057&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 09 |
-| **[Fidelity](https://www.linkedin.com/company/1871558)** | **[Summer 2027 Undergraduate Internship - Corporate Services Support](https://jobright.ai/jobs/info/6b1b346b5eb9f35750a9a6ad?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 09 |
-| **[CRC Group](https://www.crcgroup.com/)** | **[2027 Truist Securities - Investment Banking - Summer Associate Program (MBA Internship)](https://jobright.ai/jobs/info/6b1b35175eb9f35750a9a6e4?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
