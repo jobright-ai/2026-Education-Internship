@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Intuitive](https://www.intuitive.com/)** | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae240be1f9d9308370affba?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
-| ↳ | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae2987c6679108488c4c97e?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
+| **[Intuitive](https://www.intuitive.com/)** | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae2987c6679108488c4c97e?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
+| ↳ | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae240be1f9d9308370affba?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
 | **[UHS](https://uhs.com)** | **[Application Analyst Intern - ERP/Workday*](https://jobright.ai/jobs/info/6b1bb31a51e49f5c74bc9468?utm_campaign=1057&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 11 |
 | **[Mayhill Hospital](https://mayhillhospital.com)** | **[Application Analyst Intern - ERP/Workday*](https://jobright.ai/jobs/info/6b1bb2275fc04ceb21a7ef0f?utm_campaign=1057&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 11 |
 | **[UHS Physician Careers](https://www.uhsinc.com/careers/physician-career-opportunities/)** | **[Application Analyst Intern - ERP/Workday*](https://jobright.ai/jobs/info/6b1bb0b95fc04ceb21a7eeed?utm_campaign=1057&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 11 |
@@ -145,12 +145,12 @@ For a complete list, click the following sortable link below:
 | **[Brighton Jones](http://brightonjones.com)** | **[Private Wealth Management Summer Internship (Scottsdale - June 2027 Start)](https://jobright.ai/jobs/info/6aa9d25028e24cb38513c810?utm_campaign=1057&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 10 |
 | **[Buffalo Grove Park District](https://www.bgparks.org/)** | **[Summer Intern - Recreation](https://jobright.ai/jobs/info/6b1b9e9a23fec64f943fa2b2?utm_campaign=1057&utm_source=git)** | Illinois, United States | On Site | Dec 10 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac542c636cddf7396f3971?utm_campaign=1057&utm_source=git)** | Medley, FL, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aaaca434be87a72913a1614?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6acc31a5002e496d4beee196?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
 | ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac1c7d3e3ce93970c7bbfc?utm_campaign=1057&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ada77e3753873e2040e?utm_campaign=1057&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 10 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aa9ce0728e24cb38513c5c8?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6acc31a5002e496d4beee196?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
 | ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ac277e3753873e2040a?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aaaca434be87a72913a1614?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aa9ce0728e24cb38513c5c8?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 10 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ada77e3753873e2040e?utm_campaign=1057&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 10 |
 | **[Cedars-Sinai](https://www.cedars-sinai.org)** | **[Research Intern (Academic Credit) - Department of Medicine - Per Diem (On-site)](https://jobright.ai/jobs/info/6b187ec3a54f2b9c74e67fd5?utm_campaign=1057&utm_source=git)** | Los Angeles, California, United States | On Site | Dec 10 |
 | **[Louisiana Public Health Institute](https://lphi.org)** | **[Clinical Transformation Intern](https://jobright.ai/jobs/info/6b1a8a0d5eb9f35750a96211?utm_campaign=1057&utm_source=git)** | New Orleans, LA, United States | Hybrid | Dec 10 |
 | **[Pentair](http://www.pentair.com)** | **[Engineering Leadership Development Internship Program – Summer 2027](https://jobright.ai/jobs/info/6a709fe0357dfc6ff2b39ddc?utm_campaign=1057&utm_source=git)** | Golden Valley, MN, United States | On Site | Dec 10 |
