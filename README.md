@@ -57,7 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[EMC Insurance Companies](http://www.emcins.com/)** | **[Intern - Claims Training](https://jobright.ai/jobs/info/6ac7b9be0e573df8adc73d2c?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 12 |
+| **[Valmont Industries, Inc.](http://www.valmont.com)** | **[Learning Specialist Intern, Dealer Success](https://jobright.ai/jobs/info/6b0083dbe0dc96195928194c?utm_campaign=1057&utm_source=git)** | Omaha, NE, United States | On Site | Dec 12 |
+| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Global Capital Markets](https://jobright.ai/jobs/info/6ac684200e027c0f3b3b2ceb?utm_campaign=1057&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 12 |
+| **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6acc31a5002e496d4beee196?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 12 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac1c7d3e3ce93970c7bbfc?utm_campaign=1057&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 12 |
+| **[EMC Insurance Companies](http://www.emcins.com/)** | **[Intern - Claims Training](https://jobright.ai/jobs/info/6ac7acfca444ac5d36f852a1?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 12 |
 | **[Lutheran Social Services of Illinois](https://www.lssi.org/)** | **[Internship, BHS- Outreach and Education](https://jobright.ai/jobs/info/6ae02b570a4cc7090f985e33?utm_campaign=1057&utm_source=git)** | Des Plaines, IL, United States | On Site | Dec 12 |
 | **[Phoenix Industrial, Inc., a MasTec Company](https://phxind.com)** | **[Safety Intern](https://jobright.ai/jobs/info/6ae4f4b077c09cb3bd4b0847?utm_campaign=1057&utm_source=git)** | Louisville, CO, United States | On Site | Dec 12 |
 | **[MasTec Clean Energy & Infrastructure](http://mastec.com)** | **[Safety Intern](https://jobright.ai/jobs/info/6ae4fe7ed45dc30fb7d34433?utm_campaign=1057&utm_source=git)** | Louisville, Colorado, United States | On Site | Dec 12 |
@@ -132,8 +136,8 @@ For a complete list, click the following sortable link below:
 | **[NYU Langone Health](https://nyulangone.org/)** | **[Student Intern](https://jobright.ai/jobs/info/6b1af4b249662caa721aedfa?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Student Intern](https://jobright.ai/jobs/info/6b16e4340e5f00f17d068896?utm_campaign=1057&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 11 |
 | **[Lockton](https://global.lockton.com)** | **[Rotational Intern](https://jobright.ai/jobs/info/6aa1df73500b01124c77f776?utm_campaign=1057&utm_source=git)** | Overland Park, KS, United States | On Site | Dec 11 |
-| **[Intuitive](https://www.intuitive.com/)** | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae2987c6679108488c4c97e?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
-| ↳ | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae240be1f9d9308370affba?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
+| **[Intuitive](https://www.intuitive.com/)** | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae240be1f9d9308370affba?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
+| ↳ | **[Medical Education & Communication Intern](https://jobright.ai/jobs/info/6ae2987c6679108488c4c97e?utm_campaign=1057&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
 | **[UHS](https://uhs.com)** | **[Application Analyst Intern - ERP/Workday*](https://jobright.ai/jobs/info/6b1bb31a51e49f5c74bc9468?utm_campaign=1057&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 11 |
 | **[Mayhill Hospital](https://mayhillhospital.com)** | **[Application Analyst Intern - ERP/Workday*](https://jobright.ai/jobs/info/6b1bb2275fc04ceb21a7ef0f?utm_campaign=1057&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 11 |
 | **[UHS Physician Careers](https://www.uhsinc.com/careers/physician-career-opportunities/)** | **[Application Analyst Intern - ERP/Workday*](https://jobright.ai/jobs/info/6b1bb0b95fc04ceb21a7eeed?utm_campaign=1057&utm_source=git)** | King of Prussia, PA, United States | On Site | Dec 11 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Strive Solutions](strive-solutions.org)** | **[Learning & Development Intern](https://jobright.ai/jobs/info/6b1b6e0349662caa721b1aaf?utm_campaign=1057&utm_source=git)** | North Liberty, IA, United States | On Site | Dec 10 |
 | **[golden eyes project](https://www.goldeneyesproject.com)** | **[Creative & Educational Writing Intern](https://jobright.ai/jobs/info/6b1b5759b24cbc6d6832d4e1?utm_campaign=1057&utm_source=git)** | Navarre, FL, United States | Remote | Dec 10 |
 | **[Atlantic Health](http://www.atlantichealth.org)** | **[Pediatric Orthopedic Intern](https://jobright.ai/jobs/info/6b1b0d29b24cbc6d6832be72?utm_campaign=1057&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 10 |
-| **[University of Oklahoma](http://www.ou.edu)** | **[(FWS) Girl Scouts - Spring & Summer Programs and Camp Intern (Spring)](https://jobright.ai/jobs/info/6b1b47cbb24cbc6d6832d2b9?utm_campaign=1057&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 10 |
-| **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Internship Program- Roanoke, VA 2026-27](https://jobright.ai/jobs/info/6b1b36324bab701e690ccb44?utm_campaign=1057&utm_source=git)** | Roanoke, VA, United States | On Site | Dec 10 |
-| **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[2027 Intern - PhD Dissertation Fellow](https://jobright.ai/jobs/info/6ac5968c064da25272e17986?utm_campaign=1057&utm_source=git)** | Dallas, TX, United States | On Site | Dec 10 |
-| **[Amazon](https://amazon.com)** | **[Injury Prevention Specialist Intern](https://jobright.ai/jobs/info/6a88cc624afae74a0834da0a?utm_campaign=1057&utm_source=git)** | Temple Terrace, FL, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
