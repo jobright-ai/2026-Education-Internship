@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Digital Workplace](https://jobright.ai/jobs/info/6b1ceb41959ce4f699bfcd17?utm_campaign=1057&utm_source=git)** | Whippany, NJ, United States | On Site | Dec 11 |
 | **[Arkansas Children's](https://www.archildrens.org/locations/arkansas-childrens-nw)** | **[Community Engagement Intern- Summer 2027](https://jobright.ai/jobs/info/6af35284769e9374033c537c?utm_campaign=1057&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 11 |
 | **[Versiti Blood Center of Illinois](https://www.versiti.org/)** | **[Summer 2027 Student Internship - Lab Operations](https://jobright.ai/jobs/info/6b1ca17f4818b9566e31ac7a?utm_campaign=1057&utm_source=git)** | Wauwatosa, WI, United States | On Site | Dec 11 |
 | **[Duke University](http://www.duke.edu)** | **[NonDuke Student/Intern Job Details / Duke Careers](https://jobright.ai/jobs/info/6afc8a836919d6792ef9effb?utm_campaign=1057&utm_source=git)** | Durham, NC, United States | On Site | Dec 11 |
@@ -153,8 +154,7 @@ For a complete list, click the following sortable link below:
 | **[Univera Healthcare](https://www.univerahealthcare.com)** | **[College Intern - Spring 2027 - Enrollment Operations](https://jobright.ai/jobs/info/6b1b3568c4310730532554cb?utm_campaign=1057&utm_source=git)** | Rochester, NY, United States | On Site | Dec 10 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern New Orleans, LA](https://jobright.ai/jobs/info/6b1b417362673928271bd294?utm_campaign=1057&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 10 |
 | **[American Express](http://www.americanexpress.com)** | **[Campus Undergraduate Summer Internship Program 2027 – International Card Services & Global Merchant Network Services – Toronto, Canada](https://jobright.ai/jobs/info/6b1afb2249662caa721af19b?utm_campaign=1057&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
-| **[Northwestern Medicine](http://nm.org)** | **[Assistant Summer Program Coordinator - Summer 2027](https://jobright.ai/jobs/info/6b1c2792c556152b40920c59?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
-| ↳ | **[Summer Program Coordinator - 2027](https://jobright.ai/jobs/info/6b1c277ff37a0e9d31bf6144?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
+| **[Northwestern Medicine](http://nm.org)** | **[Summer Program Coordinator - 2027](https://jobright.ai/jobs/info/6b1c277ff37a0e9d31bf6144?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
+| ↳ | **[Assistant Summer Program Coordinator - Summer 2027](https://jobright.ai/jobs/info/6b1c2792c556152b40920c59?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
 | **[M&T Bank](https://www3.mtb.com/)** | **[2027 Summer High School Technology Internship Program](https://jobright.ai/jobs/info/6b1c69638765b02ed79b740a?utm_campaign=1057&utm_source=git)** | Buffalo, NY, United States | On Site | Dec 10 |
-| **[Duke University](http://www.duke.edu)** | **[NonDuke Student/Intern](https://jobright.ai/jobs/info/6b1c9c09959ce4f699bfc212?utm_campaign=1057&utm_source=git)** | Durham, NC, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
