@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Business Systems Training Analyst Intern](https://jobright.ai/jobs/info/6b232d8d1088b4cc18e47c72?utm_campaign=1057&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 16 |
 | **[enFocus Inc](https://en-focus.org/)** | **[CLIMB Summer Internship](https://jobright.ai/jobs/info/6b22d7ca665b591caac3d17c?utm_campaign=1057&utm_source=git)** | Elkhart, IN, United States | On Site | Dec 16 |
 | **[YMCA of Greater Houston](https://ymcahouston.org/)** | **[Youth Development Co-Op Counselor - Eagle Springs (Humble ISD)](https://jobright.ai/jobs/info/6b22fb39665b591caac3ef7b?utm_campaign=1057&utm_source=git)** | Humble, TX, United States | On Site | Dec 16 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Unpaid Language Assistant Intern (Spanish/English)](https://jobright.ai/jobs/info/6b22cf4093b485be5434118a?utm_campaign=1057&utm_source=git)** | Freehold, New Jersey, United States | On Site | Dec 16 |
@@ -66,9 +65,9 @@ For a complete list, click the following sortable link below:
 | **[State of Indiana](https://www.in.gov)** | **[CHE Outreach Intern Summer 2027](https://jobright.ai/jobs/info/6b22d96b93b485be54341d65?utm_campaign=1057&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 16 |
 | **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Internship Program- Roanoke, VA 2026-27](https://jobright.ai/jobs/info/6b1b36324bab701e690ccb44?utm_campaign=1057&utm_source=git)** | Roanoke, VA, United States | On Site | Dec 16 |
 | **[Foundation Risk Partners](https://foundationrp.com/)** | **[Summer 2027 Internship](https://jobright.ai/jobs/info/6a96f153b22f636c81414a25?utm_campaign=1057&utm_source=git)** | Louisville, KY, United States | On Site | Dec 16 |
-| **[HealthCorps](https://www.HealthCorps.org)** | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a984006def18223c854e3e2?utm_campaign=1057&utm_source=git)** | Portsmouth, OH, United States | Hybrid | Dec 16 |
-| ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a90df9ca1988648667636f3?utm_campaign=1057&utm_source=git)** | Ada, OK, United States | Hybrid | Dec 16 |
+| **[HealthCorps](https://www.HealthCorps.org)** | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a90df9ca1988648667636f3?utm_campaign=1057&utm_source=git)** | Ada, OK, United States | Hybrid | Dec 16 |
 | ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6b22fde8d650a1260a429a89?utm_campaign=1057&utm_source=git)** | Charleston, WV, United States | Hybrid | Dec 16 |
+| ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a984006def18223c854e3e2?utm_campaign=1057&utm_source=git)** | Portsmouth, OH, United States | Hybrid | Dec 16 |
 | ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a8ffe0d8ffa38557e6cad1e?utm_campaign=1057&utm_source=git)** | Oklahoma City, OK, United States | Hybrid | Dec 16 |
 | **[golden eyes project](https://www.goldeneyesproject.com)** | **[Creative & Educational Writing Intern](https://jobright.ai/jobs/info/6b22f9c2a6f00505d4e64e18?utm_campaign=1057&utm_source=git)** | Navarre, FL, United States | Remote | Dec 16 |
 | **[Vulcan Elements](https://www.vulcanelements.com)** | **[Instructional Design Intern](https://jobright.ai/jobs/info/6b22f783665b591caac3ebc1?utm_campaign=1057&utm_source=git)** | Benson, NC, United States | On Site | Dec 16 |
@@ -120,6 +119,7 @@ For a complete list, click the following sortable link below:
 | **[Farmingdale State College](http://www.farmingdale.edu/)** | **[Part-Time Internship Coordinator - Nexus Center](https://jobright.ai/jobs/info/6b21d4e81622c669628fec56?utm_campaign=1057&utm_source=git)** | Farmingdale, NY, United States | On Site | Dec 15 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - CHE - Career & Technical Education Job Details / State of Indiana](https://jobright.ai/jobs/info/6b224f9619685f257d0ad799?utm_campaign=1057&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 15 |
 | **[Mitsubishi Chemical America](https://us.mitsubishi-chemical.com)** | **[Instructional Design Intern](https://jobright.ai/jobs/info/6b23044f93b485be54343c6c?utm_campaign=1057&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 15 |
+| **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[Business Systems Training Analyst Intern](https://jobright.ai/jobs/info/6b23391393b485be5434593b?utm_campaign=1057&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 15 |
 | **[Brooklyn Public Library](https://brooklynblockeddriveway.com/)** | **[PT Welcome Home Intern](https://jobright.ai/jobs/info/6b232896d650a1260a42b2cb?utm_campaign=1057&utm_source=git)** | Williamsburgh Library, United States of America | On Site | Dec 15 |
 | **[Ferring Pharmaceuticals](https://www.ferring.com)** | **[Undergraduate Intern- Patient Access & Services](https://jobright.ai/jobs/info/6b21c9133e9ec7da8310e4c5?utm_campaign=1057&utm_source=git)** | Parsippany, NJ, United States | On Site | Dec 15 |
 | ↳ | **[Undergraduate Intern- Market Access](https://jobright.ai/jobs/info/6b21c92e1622c669628fe6cf?utm_campaign=1057&utm_source=git)** | Parsippany, NJ, United States | On Site | Dec 15 |
