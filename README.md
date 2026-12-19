@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[University of Cincinnati](http://www.uc.edu/)** | **[Career Services, Student Associate Intern, UC Blue Ash College](https://jobright.ai/jobs/info/6b2686e58adab3bec560e1e1?utm_campaign=1057&utm_source=git)** | Blue Ash, OH, United States | On Site | Dec 19 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027- Indigenous Student Internship, Ontario North and East](https://jobright.ai/jobs/info/6b267ac96b78cb6383709e72?utm_campaign=1057&utm_source=git)** | North Bay, ON, Canada | On Site | Dec 19 |
 | ↳ | **[Summer 2027- Indigenous Student Internship, Alberta](https://jobright.ai/jobs/info/6b267ab36b78cb6383709e70?utm_campaign=1057&utm_source=git)** | Grande Prairie, Alberta, Canada | On Site | Dec 19 |
 | ↳ | **[Summer 2027- Indigenous Student Internship, South Western Ontario](https://jobright.ai/jobs/info/6b0a43f9b80cc2b409d8700b?utm_campaign=1057&utm_source=git)** | Guelph, ON, Canada | On Site | Dec 19 |
@@ -74,6 +75,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[University, Digital Transformation Analyst - Spring Intern](https://jobright.ai/jobs/info/6aea31dc1ba298c777770743?utm_campaign=1057&utm_source=git)** | Arlington, VA, United States | On Site | Dec 19 |
 | **[Barkera®](https://barkera.com)** | **[Pre-Veterinary Student  (Intern)](https://jobright.ai/jobs/info/6a7f2c95b56bea5779c091a6?utm_campaign=1057&utm_source=git)** | Fort Lauderdale, FL, United States | Remote | Dec 18 |
 | **[Oak Hills Church](https://www.oakhillschurch.com/)** | **[Summer Intern - Next Steps Team](https://jobright.ai/jobs/info/6b25e810b389ac6326ac43b3?utm_campaign=1057&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 18 |
+| **[Duke University](http://www.duke.edu)** | **[Clinical Research Intern](https://jobright.ai/jobs/info/6b0400a3526905eb2bcf4d7a?utm_campaign=1057&utm_source=git)** | Durham, NC, United States | On Site | Dec 18 |
 | **[New York Institute of Finance](https://www.nyif.com/)** | **[Internship (Financial Programs)](https://jobright.ai/jobs/info/6b25d938095adb91852885ab?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 18 |
 | **[UCP of Central Florida](https://www.ucpcfl.org)** | **[Intern - Teacher](https://jobright.ai/jobs/info/6b1328811d0a5ca530b414b7?utm_campaign=1057&utm_source=git)** | Orlando, FL, United States | On Site | Dec 18 |
 | **[Friends University](http://www.friends.edu/)** | **[Graduate Assistant Intern FY27 - Women's Soccer (9755)](https://jobright.ai/jobs/info/6b25d3ba6b78cb63837084b3?utm_campaign=1057&utm_source=git)** | Wichita, KS, United States | On Site | Dec 18 |
@@ -89,7 +91,7 @@ For a complete list, click the following sortable link below:
 | **[Women's College Hospital](https://www.womenscollegehospital.ca/)** | **[Emily Stowe Summer Research Student - High School](https://jobright.ai/jobs/info/6b21b65f232bf49fe2e74d2f?utm_campaign=1057&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 18 |
 | **[Pike County Chamber of Commerce](https://pikecoc.com/)** | **[Student Intern](https://jobright.ai/jobs/info/6b259b638c05d77f412666d4?utm_campaign=1057&utm_source=git)** | Troy, AL, United States | On Site | Dec 18 |
 | **[BGE, Inc.](https://browngay.com)** | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6b258e8f8c05d77f41265fa0?utm_campaign=1057&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
-| ↳ | **[FRISCO - Transportation, Internship](https://jobright.ai/jobs/info/6b258922b389ac6326ac1b03?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Dec 18 |
+| ↳ | **[FRISCO - Transportation, Internship](https://jobright.ai/jobs/info/6b2589ce8c05d77f41265e23?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Dec 18 |
 | **[Louis Dreyfus Company](http://www.ldc.com/)** | **[Trader Trainee Intern (Summer 2027)](https://jobright.ai/jobs/info/6b256e32095adb9185284e4a?utm_campaign=1057&utm_source=git)** | Wilton, CT, United States | On Site | Dec 18 |
 | **[Akuna Capital](https://akunacapital.com)** | **[Trading Sneak Peek Program: May 2027 (Reaching Women+)](https://jobright.ai/jobs/info/6aff11f01c42ea8f6b9fca48?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
 | ↳ | **[Trading Sneak Peek Program](https://jobright.ai/jobs/info/6aff11dbc1c02a9acd8082f8?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
@@ -116,8 +118,8 @@ For a complete list, click the following sortable link below:
 | **[Seattle University](https://www.seattleu.edu/)** | **[2027 HRL ACUHO-I Summer Intern](https://jobright.ai/jobs/info/6b25da4ab389ac6326ac416e?utm_campaign=1057&utm_source=git)** | Seattle, WA, United States | On Site | Dec 17 |
 | **[LPL Financial](https://www.lpl.com)** | **[Intern 2027 - Community, Learning and Engagement](https://jobright.ai/jobs/info/6b25b1096b78cb6383707325?utm_campaign=1057&utm_source=git)** | Waltham, MA, United States | On Site | Dec 17 |
 | **[East Carolina University](http://www.ecu.edu/)** | **[Student Intern](https://jobright.ai/jobs/info/6b25da57095adb91852885f1?utm_campaign=1057&utm_source=git)** | Greenville, NC, United States | Hybrid | Dec 17 |
-| **[Chicago Transit Authority](http://www.transitchicago.com/)** | **[2027-2028 Yearlong Safety and Security Training Programs Intern](https://jobright.ai/jobs/info/6b25a6a7b389ac6326ac292b?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 17 |
-| ↳ | **[Summer 2027 Program Management Intern](https://jobright.ai/jobs/info/6b25a6ba8c05d77f41266cc1?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 17 |
+| **[Chicago Transit Authority](http://www.transitchicago.com/)** | **[Summer 2027 Program Management Intern](https://jobright.ai/jobs/info/6b25a6ba8c05d77f41266cc1?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 17 |
+| ↳ | **[2027-2028 Yearlong Safety and Security Training Programs Intern](https://jobright.ai/jobs/info/6b25a6a7b389ac6326ac292b?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 17 |
 | **[Aspire Public Schools](http://aspirepublicschools.org)** | **[Education Specialist (Intern Sponsorship Program)](https://jobright.ai/jobs/info/6b2478f6d32cd76f641e8ea9?utm_campaign=1057&utm_source=git)** | Central Valley, United States | On Site | Dec 17 |
 | **[Revolution Medicines](https://www.revmed.com)** | **[Intern, Clinical Operations](https://jobright.ai/jobs/info/6b249c1b79cb96bfd8bf414a?utm_campaign=1057&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 17 |
 | **[Wolf Trap Foundation for the Performing Arts](https://www.wolftrap.org/)** | **[Intern, Education Administration - Early Childhood (Summer 2027) (33064)](https://jobright.ai/jobs/info/6b122bb9085aa0770a932c99?utm_campaign=1057&utm_source=git)** | Vienna, VA, United States | On Site | Dec 17 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[International Rescue Committee](http://www.rescue.org)** | **[Adult Education Administrative Intern](https://jobright.ai/jobs/info/6b176184752291562189db68?utm_campaign=1057&utm_source=git)** | New York, New York, United States | Hybrid | Dec 17 |
 | **[ExxonMobil](https://corporate.exxonmobil.com)** | **[Students Seeking Internship/Co-op Opportunities in Trading](https://jobright.ai/jobs/info/6b019692a512f514bbde34e4?utm_campaign=1057&utm_source=git)** | Spring, TX, United States | On Site | Dec 17 |
 | **[Dow](https://www.dowchemical.com)** | **[2026-2027 Campus Internship - Procurement](https://jobright.ai/jobs/info/6b104cfa311724ec505f7e15?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Dec 17 |
-| **[The Rose Theater](https://www.rosetheater.org)** | **[Summer Theater Education Intern](https://jobright.ai/jobs/info/6b240c33e1324869ae9fc5ad?utm_campaign=1057&utm_source=git)** | Omaha Metropolitan Area, United States | On Site | Dec 17 |
-| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[INTERN - Learning & Development](https://jobright.ai/jobs/info/6b24004e4f423626a864b4c9?utm_campaign=1057&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
