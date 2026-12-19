@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Barkera®](https://barkera.com)** | **[Pre-Veterinary Student  (Intern)](https://jobright.ai/jobs/info/6a7f2c95b56bea5779c091a6?utm_campaign=1057&utm_source=git)** | Fort Lauderdale, FL, United States | Remote | Dec 18 |
 | **[Oak Hills Church](https://www.oakhillschurch.com/)** | **[Summer Intern - Next Steps Team](https://jobright.ai/jobs/info/6b25e810b389ac6326ac43b3?utm_campaign=1057&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 18 |
 | **[New York Institute of Finance](https://www.nyif.com/)** | **[Internship (Financial Programs)](https://jobright.ai/jobs/info/6b25d938095adb91852885ab?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 18 |
 | **[UCP of Central Florida](https://www.ucpcfl.org)** | **[Intern - Teacher](https://jobright.ai/jobs/info/6b1328811d0a5ca530b414b7?utm_campaign=1057&utm_source=git)** | Orlando, FL, United States | On Site | Dec 18 |
@@ -118,7 +119,7 @@ For a complete list, click the following sortable link below:
 | **[East Texas A&M University](https://www.etamu.edu)** | **[Student Worker: Honors College Internship- Angel League](https://jobright.ai/jobs/info/6b256e0e6b78cb638370510d?utm_campaign=1057&utm_source=git)** | Commerce, TX, United States | On Site | Dec 17 |
 | **[Texas Higher Education Coordinating Board](https://www.highered.texas.gov)** | **[THECB - Intern (Content and Resources)](https://jobright.ai/jobs/info/6b246ceed32cd76f641e8a6c?utm_campaign=1057&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 17 |
 | **[Blue Cross NC](https://www.bluecrossnc.com/)** | **[February 2027 SkillBridge Intern (Military Engagement Advisor) *Open to Active Duty US Military Only*](https://jobright.ai/jobs/info/6b2463e5e1324869ae9ff7d7?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 17 |
-| **[Tampa General Hospital](https://www.tgh.org)** | **[Student Intern - USFTGP UMSA Administration](https://jobright.ai/jobs/info/6b23f34479cb96bfd8beef29?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 17 |
+| **[Tampa General Hospital](https://www.tgh.org)** | **[Student Intern - USFTGP UMSA Administration](https://jobright.ai/jobs/info/6b23e66279cb96bfd8beeb3a?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 17 |
 | **[Scott Family Amazeum](https://www.amazeum.org/)** | **[Summer Camp Intern](https://jobright.ai/jobs/info/6b24663fd32cd76f641e87e1?utm_campaign=1057&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 17 |
 | **[Youth Guidance](https://www.youth-guidance.org/)** | **[Intern (2560)](https://jobright.ai/jobs/info/6a62b511d5caab4af8baf689?utm_campaign=1057&utm_source=git)** | Kansas City, Missouri, United States | On Site | Dec 17 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6a59eb46856af468ab005b5d?utm_campaign=1057&utm_source=git)** | Kansas City, MO 64111 | On Site | Dec 17 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Rosendin](https://www.rosendin.com)** | **[2027 Summer Internship - Construction Management (Southern California)](https://jobright.ai/jobs/info/6ab19338d43eb922ca0bfbd9?utm_campaign=1057&utm_source=git)** | Southern California, United States | On Site | Dec 17 |
 | **[PTC](https://www.ptc.com/en)** | **[Training Content Creator Intern (Summer 2027)](https://jobright.ai/jobs/info/6aea8adbfc85f3a394334a81?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 17 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT AGGREGATES](https://jobright.ai/jobs/info/6afdda9d0324c008a17e1cc5?utm_campaign=1057&utm_source=git)** | Medley, FL, United States | On Site | Dec 17 |
-| **[San Francisco Bay University](https://www.sfbu.edu/)** | **[MSW Clinical Case Manager Intern](https://jobright.ai/jobs/info/6b23c78f426e365208321dc9?utm_campaign=1057&utm_source=git)** | Fremont, CA, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
