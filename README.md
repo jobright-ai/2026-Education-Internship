@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Health Care Service Corporation](https://www.hcsc.com)** | **[Early Careers - Experience Researcher Senior Intern](https://jobright.ai/jobs/info/6aeb477b765815f7d745ea7a?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 19 |
+| **[Wesco](https://www.wesco.com/us/en.html)** | **[2027 Summer Internship Program (Starts June 2027)](https://jobright.ai/jobs/info/6a9ec193dacf777321a93391?utm_campaign=1057&utm_source=git)** | Pittsburgh, PA, United States | Hybrid | Dec 19 |
 | **[University of Cincinnati](http://www.uc.edu/)** | **[Career Services, Student Associate Intern, UC Blue Ash College](https://jobright.ai/jobs/info/6b2686e58adab3bec560e1e1?utm_campaign=1057&utm_source=git)** | Blue Ash, OH, United States | On Site | Dec 19 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027- Indigenous Student Internship, Ontario North and East](https://jobright.ai/jobs/info/6b267ac96b78cb6383709e72?utm_campaign=1057&utm_source=git)** | North Bay, ON, Canada | On Site | Dec 19 |
 | ↳ | **[Summer 2027- Indigenous Student Internship, Alberta](https://jobright.ai/jobs/info/6b267ab36b78cb6383709e70?utm_campaign=1057&utm_source=git)** | Grande Prairie, Alberta, Canada | On Site | Dec 19 |
@@ -89,7 +91,7 @@ For a complete list, click the following sortable link below:
 | **[Women's College Hospital](https://www.womenscollegehospital.ca/)** | **[Emily Stowe Summer Research Student - High School](https://jobright.ai/jobs/info/6b21b65f232bf49fe2e74d2f?utm_campaign=1057&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 18 |
 | **[Pike County Chamber of Commerce](https://pikecoc.com/)** | **[Student Intern](https://jobright.ai/jobs/info/6b259b638c05d77f412666d4?utm_campaign=1057&utm_source=git)** | Troy, AL, United States | On Site | Dec 18 |
 | **[BGE, Inc.](https://browngay.com)** | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6b258e8f8c05d77f41265fa0?utm_campaign=1057&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
-| ↳ | **[FRISCO - Transportation, Internship](https://jobright.ai/jobs/info/6b2589ce8c05d77f41265e23?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Dec 18 |
+| ↳ | **[FRISCO - Transportation, Internship](https://jobright.ai/jobs/info/6b258922b389ac6326ac1b03?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Dec 18 |
 | **[Louis Dreyfus Company](http://www.ldc.com/)** | **[Trader Trainee Intern (Summer 2027)](https://jobright.ai/jobs/info/6b256e32095adb9185284e4a?utm_campaign=1057&utm_source=git)** | Wilton, CT, United States | On Site | Dec 18 |
 | **[Akuna Capital](https://akunacapital.com)** | **[Trading Sneak Peek Program: May 2027 (Reaching Women+)](https://jobright.ai/jobs/info/6aff11f01c42ea8f6b9fca48?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
 | ↳ | **[Trading Sneak Peek Program](https://jobright.ai/jobs/info/6aff11dbc1c02a9acd8082f8?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
@@ -137,8 +139,8 @@ For a complete list, click the following sortable link below:
 | **[Blue Cross NC](https://www.bluecrossnc.com/)** | **[February 2027 SkillBridge Intern (Military Engagement Advisor) *Open to Active Duty US Military Only*](https://jobright.ai/jobs/info/6b2463e5e1324869ae9ff7d7?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 17 |
 | **[Tampa General Hospital](https://www.tgh.org)** | **[Student Intern - USFTGP UMSA Administration](https://jobright.ai/jobs/info/6b23f7dfd32cd76f641e4b2d?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 17 |
 | **[Scott Family Amazeum](https://www.amazeum.org/)** | **[Summer Camp Intern](https://jobright.ai/jobs/info/6b24663fd32cd76f641e87e1?utm_campaign=1057&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 17 |
-| **[Youth Guidance](https://www.youth-guidance.org/)** | **[Intern](https://jobright.ai/jobs/info/6a59eb46856af468ab005b5d?utm_campaign=1057&utm_source=git)** | Kansas City, MO 64111 | On Site | Dec 17 |
-| ↳ | **[Intern (2560)](https://jobright.ai/jobs/info/6a62b511d5caab4af8baf689?utm_campaign=1057&utm_source=git)** | Kansas City, Missouri, United States | On Site | Dec 17 |
+| **[Youth Guidance](https://www.youth-guidance.org/)** | **[Intern (2560)](https://jobright.ai/jobs/info/6a62b511d5caab4af8baf689?utm_campaign=1057&utm_source=git)** | Kansas City, Missouri, United States | On Site | Dec 17 |
+| ↳ | **[Intern](https://jobright.ai/jobs/info/6a59eb46856af468ab005b5d?utm_campaign=1057&utm_source=git)** | Kansas City, MO 64111 | On Site | Dec 17 |
 | **[Precision Castpart](http://www.precast.com)** | **[Summer 2027 Finishing Co-Op](https://jobright.ai/jobs/info/6b246373426e36520832654c?utm_campaign=1057&utm_source=git)** | Wickliffe, OH, United States | On Site | Dec 17 |
 | **[Rosendin](https://www.rosendin.com)** | **[2027 Summer Internship - Construction Management (Hawaii)](https://jobright.ai/jobs/info/6b242950426e365208324671?utm_campaign=1057&utm_source=git)** | Hawaii, United States | On Site | Dec 17 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[Art Bridges Summer 2027 Impact & Awards Systems Internship ](https://jobright.ai/jobs/info/6aff2a6672b9be368528eff4?utm_campaign=1057&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 17 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Travelers](https://www.travelers.com/)** | **[Business Insurance Underwriting Professional Development Program Internship (BI UPDP Intern)](https://jobright.ai/jobs/info/6ac92c1dc3a8af9c54a0974f?utm_campaign=1057&utm_source=git)** | Spokane Valley, Washington, United States | Hybrid | Dec 17 |
 | **[BAE Systems](http://www.baesystems.com)** | **[NonTechnical Intern 3](https://jobright.ai/jobs/info/6ab1ab69d43eb922ca0c07ca?utm_campaign=1057&utm_source=git)** | Indiana | Hybrid | Dec 17 |
 | **[International Rescue Committee](http://www.rescue.org)** | **[Adult Education Administrative Intern](https://jobright.ai/jobs/info/6b176184752291562189db68?utm_campaign=1057&utm_source=git)** | New York, New York, United States | Hybrid | Dec 17 |
-| **[ExxonMobil](https://corporate.exxonmobil.com)** | **[Students Seeking Internship/Co-op Opportunities in Trading](https://jobright.ai/jobs/info/6b019692a512f514bbde34e4?utm_campaign=1057&utm_source=git)** | Spring, TX, United States | On Site | Dec 17 |
-| **[Dow](https://www.dowchemical.com)** | **[2026-2027 Campus Internship - Procurement](https://jobright.ai/jobs/info/6b104cfa311724ec505f7e15?utm_campaign=1057&utm_source=git)** | Houston, TX, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
