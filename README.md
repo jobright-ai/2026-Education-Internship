@@ -57,7 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[LR Zoo Summer Internship Program - Zoological Research Internships](https://jobright.ai/jobs/info/6b29a8cbb389ac6326acf060?utm_campaign=1057&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 21 |
+| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Probation Intern (Hourly) Gun Violence Reduction Initiative](https://jobright.ai/jobs/info/6b1733d20e5f00f17d06c467?utm_campaign=1057&utm_source=git)** | Trenton, NJ, United States | On Site | Dec 21 |
+| ↳ | **[LR Zoo Summer Internship Program - Zoological Research Internships](https://jobright.ai/jobs/info/6b29a8cbb389ac6326acf060?utm_campaign=1057&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 21 |
 | **[Jacob's Pillow Dance Festival](https://www.jacobspillow.org)** | **[School Programs Intern](https://jobright.ai/jobs/info/6b29e6b06b78cb6383715300?utm_campaign=1057&utm_source=git)** | Becket, Massachusetts, United States | On Site | Dec 21 |
 | **[Columbia Bank Northeast](https://www.columbiabankonline.com)** | **[2027 Summer Internship Program - Commercial Banking](https://jobright.ai/jobs/info/6b29defa8adab3bec56191e5?utm_campaign=1057&utm_source=git)** | Fair Lawn, NJ, United States | On Site | Dec 21 |
 | **[Tyler Technologies](https://www.tylertech.com)** | **[Content Development Intern, Summer 2027](https://jobright.ai/jobs/info/6acd05f9a56e5406e57bf31d?utm_campaign=1057&utm_source=git)** | Plano, TX, United States | On Site | Dec 21 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Pike County Chamber of Commerce](https://pikecoc.com/)** | **[Student Intern](https://jobright.ai/jobs/info/6b259b638c05d77f412666d4?utm_campaign=1057&utm_source=git)** | Troy, AL, United States | On Site | Dec 18 |
 | **[Linde Gas & Equipment](https://www.lindedirect.com)** | **[Quality Internship](https://jobright.ai/jobs/info/6a9609b0f28891320e85fdbe?utm_campaign=1057&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 18 |
 | **[BGE, Inc.](https://browngay.com)** | **[DALLAS - Transportation, Internship](https://jobright.ai/jobs/info/6b258e8f8c05d77f41265fa0?utm_campaign=1057&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
-| ↳ | **[FRISCO - Transportation, Internship](https://jobright.ai/jobs/info/6b258922b389ac6326ac1b03?utm_campaign=1057&utm_source=git)** | Frisco, TX, United States | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
