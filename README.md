@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Parkview Health](http://www.parkview.com)** | **[Infection Prevention Summer Non-Clinical Intern](https://jobright.ai/jobs/info/6b2bd9dba09435ffa576e549?utm_campaign=1057&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 23 |
+| **[Fox Corporation](https://www.foxcorporation.com)** | **[Summer 2027 FOX Corporation Internship Program - Studio ID - Los Angeles, CA](https://jobright.ai/jobs/info/6aba2cf85ee32e740e3a4db2?utm_campaign=1057&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 23 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Curriculum Development for Wastewater Operators Intern](https://jobright.ai/jobs/info/6b16d4c4e00bdd255593875d?utm_campaign=1057&utm_source=git)** | Raleigh, NC, United States | Hybrid | Dec 23 |
 | **[Fox News Media](https://www.foxnews.com/)** | **[Summer 2027 FOX News Media Internship Program - Data Analytics - New York](https://jobright.ai/jobs/info/6aba1a23cc01395d1d22a578?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Intern, Pivot Fellowship Program](https://jobright.ai/jobs/info/6b0e62b29239b387cae1942f?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
@@ -97,10 +98,10 @@ For a complete list, click the following sortable link below:
 | **[Thrive Scholars](http://www.thrivescholars.org)** | **[Academies On-Site Intern (Commuter)](https://jobright.ai/jobs/info/6b2ad72cfa9450e2fd07c674?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | **[Deutsche Bank](https://www.db.com)** | **[Deutsche Bank Internship Program – Investment Bank: Fixed Income & Currencies – New York 2028](https://jobright.ai/jobs/info/6b0ec0c48da39f9dd1b92f34?utm_campaign=1057&utm_source=git)** | New York, NY, United States | Hybrid | Dec 22 |
 | **[John Michael Kohler Arts Center](https://jmkac.org)** | **[Education Intern](https://jobright.ai/jobs/info/6b2ad0b50f76006e96e0cb84?utm_campaign=1057&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 22 |
-| **[HealthCorps](https://www.HealthCorps.org)** | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6b22fde8d650a1260a429a89?utm_campaign=1057&utm_source=git)** | Charleston, WV, United States | Hybrid | Dec 22 |
-| ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a984006def18223c854e3e2?utm_campaign=1057&utm_source=git)** | Portsmouth, OH, United States | Hybrid | Dec 22 |
-| ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a90df9ca1988648667636f3?utm_campaign=1057&utm_source=git)** | Ada, OK, United States | Hybrid | Dec 22 |
+| **[HealthCorps](https://www.HealthCorps.org)** | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a90df9ca1988648667636f3?utm_campaign=1057&utm_source=git)** | Ada, OK, United States | Hybrid | Dec 22 |
 | ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a8ffe0d8ffa38557e6cad1e?utm_campaign=1057&utm_source=git)** | Oklahoma City, OK, United States | Hybrid | Dec 22 |
+| ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6a984006def18223c854e3e2?utm_campaign=1057&utm_source=git)** | Portsmouth, OH, United States | Hybrid | Dec 22 |
+| ↳ | **[Teen Health Education Internship](https://jobright.ai/jobs/info/6b22fde8d650a1260a429a89?utm_campaign=1057&utm_source=git)** | Charleston, WV, United States | Hybrid | Dec 22 |
 | **[Bread Financial](https://www.breadfinancial.com)** | **[Intern - Rewards Development & Delivery](https://jobright.ai/jobs/info/6b2aa4b52c400b47be4a1c84?utm_campaign=1057&utm_source=git)** | Columbus, OH, United States | Hybrid | Dec 22 |
 | **[The University of Kansas School of Business](http://www.business.ku.edu/)** | **[Graduate Student Hourly - Education Intern](https://jobright.ai/jobs/info/6b2acae590afa188b0bce395?utm_campaign=1057&utm_source=git)** | Lawrence, KS, United States | On Site | Dec 22 |
 | **[Mission Technologies, a division of HII](https://tsd.huntingtoningalls.com/)** | **[Spectrum Manager (SkillBridge Intern) - 31502](https://jobright.ai/jobs/info/6b2abd06fa9450e2fd07b70a?utm_campaign=1057&utm_source=git)** | Annapolis Junction, MD, United States | On Site | Dec 22 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Kenneth Young Center](https://www.kennethyoung.org)** | **[Community Collaborations Intern](https://jobright.ai/jobs/info/6b29ad556b78cb6383713fae?utm_campaign=1057&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 21 |
 | **[MaineHealth](https://mainehealth.org/)** | **[Intern- MHMG Primary Care Portland](https://jobright.ai/jobs/info/6b0f792630338aab090ab5f1?utm_campaign=1057&utm_source=git)** | Portland, ME, United States | On Site | Dec 21 |
 | ↳ | **[Intern- Child and Family Health](https://jobright.ai/jobs/info/6b0f79205f38f8f66eaa1223?utm_campaign=1057&utm_source=git)** | Westbrook, ME, United States | Hybrid | Dec 21 |
-| ↳ | **[Intern- Cancer Risk and Prevention](https://jobright.ai/jobs/info/6b0f793a4b9d4901f11d4ace?utm_campaign=1057&utm_source=git)** | Scarborough, Maine, United States | Hybrid | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
