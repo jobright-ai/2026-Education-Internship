@@ -57,11 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Synerga Partners](synergapartners.com)** | **[Internal Communications Intern](https://jobright.ai/jobs/info/6b321bf44eb7c84abddac888?utm_campaign=1057&utm_source=git)** | Andover, MA, United States | On Site | Dec 28 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Innovation Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68e4eb7c84abddac519?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[College Access & Completion Intern](https://jobright.ai/jobs/info/6b2426374f423626a864cbfc?utm_campaign=1057&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 27 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Finance and Business Operations Intern - Summer 2027 College COACH](https://jobright.ai/jobs/info/6b31f6ad2b2cc6cccfe7807e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[Ambulatory Clinic Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69a76ff64cd1eb4bd75?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[AI + Healthcare  - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69aa1c613142a3b5d1f?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
+| ↳ | **[Ambulatory Clinic Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69a76ff64cd1eb4bd75?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Research Recruitment &amp; Community Outreach - Summer 2027 COACH Program](https://jobright.ai/jobs/info/6b31f6992b2cc6cccfe78078?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Enterprise Communications Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f699a1c613142a3b5d1e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Research Assistant - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f693241a73c892d47094?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
@@ -98,8 +99,8 @@ For a complete list, click the following sortable link below:
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship - 2027](https://jobright.ai/jobs/info/6ada4439e4b94611ab85ac14?utm_campaign=1057&utm_source=git)** | Moncton, NB, Canada | On Site | Dec 26 |
 | **[Brevan Howard](http://www.brevanhoward.com)** | **[2027 Summer Internship Program – Systematic Trading, New York](https://jobright.ai/jobs/info/6ab7e834d7fde2c08ec8c1d1?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[Cleveland-Cliffs](http://www.clevelandcliffs.com)** | **[Talent Development Intern](https://jobright.ai/jobs/info/6b2a863f2c400b47be4a0ffc?utm_campaign=1057&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 26 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa168422f936e4a53dab843?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa1632cef23570cae2439dd?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa1632cef23570cae2439dd?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa168422f936e4a53dab843?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | **[Jencap](https://jencapgroup.com)** | **[2027 Summer Insurance Internship - Worcester, MA](https://jobright.ai/jobs/info/6b13167f8871bada0e27f42d?utm_campaign=1057&utm_source=git)** | Worcester, MA, United States | On Site | Dec 26 |
 | **[Unum](http://www.unum.com)** | **[Unum Scholar Intern - Columbia, SC](https://jobright.ai/jobs/info/6954bb58f1f8465b79ebf8b7?utm_campaign=1057&utm_source=git)** | Columbia, South Carolina, USA | Hybrid | Dec 26 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT AGGREGATES Job Details / Cemex](https://jobright.ai/jobs/info/6af8cba3cb5a5d4a77fcd3d3?utm_campaign=1057&utm_source=git)** | New Braunfels, TX, United States | On Site | Dec 26 |
@@ -151,10 +152,9 @@ For a complete list, click the following sortable link below:
 | **[Alcon](http://www.alcon.com)** | **[Summer 2027 Intern – Surgical Global Services, Educational Technology](https://jobright.ai/jobs/info/6b1097bf47161f4e18f5d7b1?utm_campaign=1057&utm_source=git)** | Lake Forest, CA, United States | On Site | Dec 24 |
 | **[Hermès](https://www.hermes.com/us/en/)** | **[Learning Intern - (2027 Semester 1) - Generation H](https://jobright.ai/jobs/info/6b1168c52334ce8f253bdcb1?utm_campaign=1057&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 24 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6acc31a5002e496d4beee196?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 24 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aaaca434be87a72913a1614?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 24 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aa9ce0728e24cb38513c5c8?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 24 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b1f76a2999440b862fd93fe?utm_campaign=1057&utm_source=git)** | Medley, FL, United States | On Site | Dec 24 |
-| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ac277e3753873e2040a?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 24 |
 | ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ada77e3753873e2040e?utm_campaign=1057&utm_source=git)** | Birmingham, AL, United States | On Site | Dec 24 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aaaca434be87a72913a1614?utm_campaign=1057&utm_source=git)** | Maryville, TN, United States | On Site | Dec 24 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac1c7d3e3ce93970c7bbfc?utm_campaign=1057&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 24 |
 | ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX](https://jobright.ai/jobs/info/6aac542c636cddf7396f3971?utm_campaign=1057&utm_source=git)** | Medley, FL, United States | On Site | Dec 24 |
+| ↳ | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140ac277e3753873e2040a?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
