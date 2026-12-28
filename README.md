@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Brevan Howard](http://www.brevanhoward.com)** | **[2027 Summer Internship Program – Systematic Data Strategy, New York](https://jobright.ai/jobs/info/6ae83113bad9293a40a445d3?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT READY MIX Job Details / Cemex](https://jobright.ai/jobs/info/6b140a7477e3753873e20402?utm_campaign=1057&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 28 |
 | **[Hyatt](http://www.hyatt.com/)** | **[Summer 2027 - Events Corporate Internship Program](https://jobright.ai/jobs/info/6ac87ac3fcdafb60c6a48a6c?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 28 |
 | **[H. J. Russell & Company](http://hjrussell.com)** | **[Summer Intern 2027 - TX](https://jobright.ai/jobs/info/6ac005384ac55253f5d67190?utm_campaign=1057&utm_source=git)** | Dallas, TX, United States | On Site | Dec 28 |
@@ -74,8 +75,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Project Assistance Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68b2b2cc6cccfe7806c?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Surgical Scheduler Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68a76ff64cd1eb4bd6a?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Clinical Research Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f6854eb7c84abddac515?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[Research Data Quality Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d10?utm_campaign=1057&utm_source=git)** | Brookline, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Research Fellow - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f683241a73c892d4708e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
+| ↳ | **[Research Data Quality Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d10?utm_campaign=1057&utm_source=git)** | Brookline, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Undergraduate Research Assistant (ELEVATE Study) - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f6822b2cc6cccfe78068?utm_campaign=1057&utm_source=git)** | Brookline, MA, United States | On Site | Dec 27 |
 | ↳ | **[Research Intern - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f67c2b2cc6cccfe78063?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Clinical Informatics Intern  - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f67676ff64cd1eb4bd60?utm_campaign=1057&utm_source=git)** | Boston | Hybrid | Dec 27 |
@@ -105,8 +106,8 @@ For a complete list, click the following sortable link below:
 | **[Enterprise](https://www.enterprise.com)** | **[Management Trainee Summer Internship - 2027](https://jobright.ai/jobs/info/6ada4439e4b94611ab85ac14?utm_campaign=1057&utm_source=git)** | Moncton, NB, Canada | On Site | Dec 26 |
 | **[Brevan Howard](http://www.brevanhoward.com)** | **[2027 Summer Internship Program – Systematic Trading, New York](https://jobright.ai/jobs/info/6ab7e834d7fde2c08ec8c1d1?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[Cleveland-Cliffs](http://www.clevelandcliffs.com)** | **[Talent Development Intern](https://jobright.ai/jobs/info/6b2a863f2c400b47be4a0ffc?utm_campaign=1057&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 26 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa1632cef23570cae2439dd?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa168422f936e4a53dab843?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa168422f936e4a53dab843?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Program Specialist)](https://jobright.ai/jobs/info/6aa1632cef23570cae2439dd?utm_campaign=1057&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | **[Jencap](https://jencapgroup.com)** | **[2027 Summer Insurance Internship - Worcester, MA](https://jobright.ai/jobs/info/6b13167f8871bada0e27f42d?utm_campaign=1057&utm_source=git)** | Worcester, MA, United States | On Site | Dec 26 |
 | **[Unum](http://www.unum.com)** | **[Unum Scholar Intern - Columbia, SC](https://jobright.ai/jobs/info/6954bb58f1f8465b79ebf8b7?utm_campaign=1057&utm_source=git)** | Columbia, South Carolina, USA | Hybrid | Dec 26 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT AGGREGATES Job Details / Cemex](https://jobright.ai/jobs/info/6af8cba3cb5a5d4a77fcd3d3?utm_campaign=1057&utm_source=git)** | New Braunfels, TX, United States | On Site | Dec 26 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Rush University Medical Center](https://www.rush.edu/)** | **[Student Intern Ii](https://jobright.ai/jobs/info/6b2dd2fbc470f06583e49b4f?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Dec 24 |
 | **[Summit Credit Union](https://www.summitcreditunion.com/)** | **[Summer 2027 - Learning Experience and Career Development Internship](https://jobright.ai/jobs/info/6b2d37a3236dc79e96dee046?utm_campaign=1057&utm_source=git)** | Cottage Grove, WI 53527, United States | On Site | Dec 24 |
 | **[Alcon](http://www.alcon.com)** | **[Summer 2027 Intern – Surgical Global Services, Educational Technology](https://jobright.ai/jobs/info/6b1097bf47161f4e18f5d7b1?utm_campaign=1057&utm_source=git)** | Lake Forest, CA, United States | On Site | Dec 24 |
-| **[Hermès](https://www.hermes.com/us/en/)** | **[Learning Intern - (2027 Semester 1) - Generation H](https://jobright.ai/jobs/info/6b1168c52334ce8f253bdcb1?utm_campaign=1057&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
