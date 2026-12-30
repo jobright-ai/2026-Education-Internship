@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Vulcan Elements](https://www.vulcanelements.com)** | **[Instructional Design Intern](https://jobright.ai/jobs/info/6b22f783665b591caac3ebc1?utm_campaign=1057&utm_source=git)** | Benson, NC, United States | On Site | Dec 30 |
 | **[CVS Health](https://www.cvshealth.com/)** | **[Store Brands Corporate Internship - Summer 2027](https://jobright.ai/jobs/info/6afdf878f170d82b39670126?utm_campaign=1057&utm_source=git)** | Woonsocket, RI, United States | Hybrid | Dec 30 |
 | **[AEG](http://www.aegworldwide.com)** | **[Spring Intern, Product Knowledge (AXS)](https://jobright.ai/jobs/info/6b3530c2d57a28677af868e6?utm_campaign=1057&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Undergraduate (technical)](https://jobright.ai/jobs/info/6afbaa4606c0aac84dd97efc?utm_campaign=1057&utm_source=git)** | Poway, CA, United States | On Site | Dec 30 |
@@ -121,8 +122,8 @@ For a complete list, click the following sortable link below:
 | **[The Cincinnati Insurance Companies](http://www.cinfin.com)** | **[Student Opportunities - Learning & Development Internship - Summer 2027 (Hybrid)](https://jobright.ai/jobs/info/6b32dd67241a73c892d4d983?utm_campaign=1057&utm_source=git)** | Fairfield, OH, United States | Hybrid | Dec 28 |
 | **[Jackson Healthcare](http://www.jacksonhealthcare.com)** | **[Learning & Development Intern](https://jobright.ai/jobs/info/6b3427c87705faf5cbe8d406?utm_campaign=1057&utm_source=git)** | Alpharetta, Georgia, United States | On Site | Dec 28 |
 | **[Seton Hall University](http://www.shu.edu/)** | **[Clinical Intern Supervisor](https://jobright.ai/jobs/info/6b32f7bfa1c613142a3bce1d?utm_campaign=1057&utm_source=git)** | South Orange, NJ, United States | On Site | Dec 28 |
-| **[GoTo Foods](https://www.gotofoods.com)** | **[Intern, Training](https://jobright.ai/jobs/info/6b32cfe3241a73c892d4d521?utm_campaign=1057&utm_source=git)** | Atlanta, Georgia, United States | On Site | Dec 28 |
-| ↳ | **[Intern, Training & Development](https://jobright.ai/jobs/info/6b32cfe9241a73c892d4d525?utm_campaign=1057&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 28 |
+| **[GoTo Foods](https://www.gotofoods.com)** | **[Intern, Training & Development](https://jobright.ai/jobs/info/6b32cfe9241a73c892d4d525?utm_campaign=1057&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 28 |
+| ↳ | **[Intern, Training](https://jobright.ai/jobs/info/6b32cfe3241a73c892d4d521?utm_campaign=1057&utm_source=git)** | Atlanta, Georgia, United States | On Site | Dec 28 |
 | **[Mt. Cuba Center](https://www.mtcubacenter.org)** | **[Digital Learning Multimedia Internship](https://jobright.ai/jobs/info/6b2d847cc470f06583e4948f?utm_campaign=1057&utm_source=git)** | Hockessin, Delaware, United States | Hybrid | Dec 28 |
 | **[CoxHealth](https://www.coxhealth.com/)** | **[General Intern - Quality & Safety](https://jobright.ai/jobs/info/6b32d65c2b2cc6cccfe7e85a?utm_campaign=1057&utm_source=git)** | Springfield, MO, United States | On Site | Dec 28 |
 | **[The Brattle Group](http://www.brattle.com)** | **[Summer Associate - 2027](https://jobright.ai/jobs/info/6b20699322255db1d5b2b7e0?utm_campaign=1057&utm_source=git)** | Washington, DC, United States | On Site | Dec 28 |
@@ -143,18 +144,17 @@ For a complete list, click the following sortable link below:
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Innovation Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68e4eb7c84abddac519?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | **[Kearney](https://www.kearney.com/)** | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33277fa9f16d41e71714ca?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33277ab6ded0b229276bf3?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
-| ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33275d2b2cc6cccfe7fb31?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b332769a9f16d41e71714bc?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
+| ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33275d2b2cc6cccfe7fb31?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney MBA Boot Camp Summer Associate 2027](https://jobright.ai/jobs/info/6b33275c4eb7c84abddb40ec?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[College Access & Completion Intern](https://jobright.ai/jobs/info/6b2426374f423626a864cbfc?utm_campaign=1057&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 27 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Full-Time Paid Intern - Temple Department](https://jobright.ai/jobs/info/6b32df7d4eb7c84abddb2f2c?utm_campaign=1057&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 27 |
 | **[Centene Corporation](http://centene.com)** | **[Member Outreach Undergraduate Summer Intern - FL](https://jobright.ai/jobs/info/6b34272629124bfbce9bd0af?utm_campaign=1057&utm_source=git)** | Florida, United States | Remote | Dec 27 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Finance and Business Operations Intern - Summer 2027 College COACH](https://jobright.ai/jobs/info/6b31f6ad2b2cc6cccfe7807e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[AI + Healthcare  - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69aa1c613142a3b5d1f?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Ambulatory Clinic Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69a76ff64cd1eb4bd75?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
+| ↳ | **[AI + Healthcare  - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69aa1c613142a3b5d1f?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Enterprise Communications Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f699a1c613142a3b5d1e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Research Recruitment &amp; Community Outreach - Summer 2027 COACH Program](https://jobright.ai/jobs/info/6b31f6992b2cc6cccfe78078?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Research Assistant - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f693241a73c892d47094?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Department of Pediatrics Quality Program Intern (Admin) - Summer 2027](https://jobright.ai/jobs/info/6b31f68f4eb7c84abddac51b?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[Clinical Research Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68e76ff64cd1eb4bd6f?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
