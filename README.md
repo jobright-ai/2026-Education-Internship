@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Brighton Jones](http://brightonjones.com)** | **[Private Wealth Management Summer Internship (Scottsdale - June 2027 Start)](https://jobright.ai/jobs/info/6aa9d25028e24cb38513c810?utm_campaign=1057&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 29 |
 | **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Undergraduate Internship Program](https://jobright.ai/jobs/info/6b130cb464a918e3999f7d08?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
 | **[Clarity](https://www.clarityinnovates.com)** | **[Skillbridge Internships](https://jobright.ai/jobs/info/6a53d8d78ef95364ead9390e?utm_campaign=1057&utm_source=git)** | Herndon, VA, United States | On Site | Dec 29 |
 | **[Ace Hardware Corporation](http://www.acehardware.com/)** | **[Retail Training Curriculum Development Internship - Summer 2027, Full Time (Paid/12 Weeks)](https://jobright.ai/jobs/info/6b2344b51088b4cc18e485dd?utm_campaign=1057&utm_source=git)** | Oak Brook, IL, United States | On Site | Dec 29 |
@@ -116,16 +117,16 @@ For a complete list, click the following sortable link below:
 | **[H. J. Russell & Company](http://hjrussell.com)** | **[Summer Intern 2027 - TX](https://jobright.ai/jobs/info/6ac005384ac55253f5d67190?utm_campaign=1057&utm_source=git)** | Dallas, TX, United States | On Site | Dec 28 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Innovation Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68e4eb7c84abddac519?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | **[Kearney](https://www.kearney.com/)** | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33277fa9f16d41e71714ca?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
-| ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b332769a9f16d41e71714bc?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33275d2b2cc6cccfe7fb31?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
+| ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b332769a9f16d41e71714bc?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33277ab6ded0b229276bf3?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney MBA Boot Camp Summer Associate 2027](https://jobright.ai/jobs/info/6b33275c4eb7c84abddb40ec?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[College Access & Completion Intern](https://jobright.ai/jobs/info/6b2426374f423626a864cbfc?utm_campaign=1057&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 27 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Full-Time Paid Intern - Temple Department](https://jobright.ai/jobs/info/6b32df7d4eb7c84abddb2f2c?utm_campaign=1057&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 27 |
 | **[Centene Corporation](http://centene.com)** | **[Member Outreach Undergraduate Summer Intern - FL](https://jobright.ai/jobs/info/6b34272629124bfbce9bd0af?utm_campaign=1057&utm_source=git)** | Florida, United States | Remote | Dec 27 |
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Finance and Business Operations Intern - Summer 2027 College COACH](https://jobright.ai/jobs/info/6b31f6ad2b2cc6cccfe7807e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[Ambulatory Clinic Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69a76ff64cd1eb4bd75?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[AI + Healthcare  - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69aa1c613142a3b5d1f?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
+| ↳ | **[Ambulatory Clinic Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69a76ff64cd1eb4bd75?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Research Recruitment &amp; Community Outreach - Summer 2027 COACH Program](https://jobright.ai/jobs/info/6b31f6992b2cc6cccfe78078?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Enterprise Communications Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f699a1c613142a3b5d1e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Research Assistant - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f693241a73c892d47094?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[BGE, Inc.](https://browngay.com)** | **[FAYETTEVILLE - Transportation, Internship](https://jobright.ai/jobs/info/6af6ed203ba46d7b6c162716?utm_campaign=1057&utm_source=git)** | Fayetteville, AR, United States | On Site | Dec 27 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Summer Internships in Newark, DE](https://jobright.ai/jobs/info/6b30db6f4eb7c84abddab288?utm_campaign=1057&utm_source=git)** | Newark, DE, United States | On Site | Dec 27 |
 | ↳ | **[Undergraduate Summer Internships in Coppell, TX](https://jobright.ai/jobs/info/6b12feb61d0a5ca530b3f8cc?utm_campaign=1057&utm_source=git)** | Coppell, TX, United States | On Site | Dec 27 |
-| **[HII](https://hii.com)** | **[PRODUCT TRAINER INTERN (SKILLBRIDGE)](https://jobright.ai/jobs/info/6af54c29cbd2ee75d1560a88?utm_campaign=1057&utm_source=git)** | Newport News, VA, United States | On Site | Dec 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
