@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Undergraduate Internship Program](https://jobright.ai/jobs/info/6b130cb464a918e3999f7d08?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
 | **[Clarity](https://www.clarityinnovates.com)** | **[Skillbridge Internships](https://jobright.ai/jobs/info/6a53d8d78ef95364ead9390e?utm_campaign=1057&utm_source=git)** | Herndon, VA, United States | On Site | Dec 29 |
 | **[Ace Hardware Corporation](http://www.acehardware.com/)** | **[Retail Training Curriculum Development Internship - Summer 2027, Full Time (Paid/12 Weeks)](https://jobright.ai/jobs/info/6b2344b51088b4cc18e485dd?utm_campaign=1057&utm_source=git)** | Oak Brook, IL, United States | On Site | Dec 29 |
 | **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Undergraduate Internship Program](https://jobright.ai/jobs/info/6b1b70e2fbb32daf57ac49b9?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
@@ -125,8 +126,8 @@ For a complete list, click the following sortable link below:
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Finance and Business Operations Intern - Summer 2027 College COACH](https://jobright.ai/jobs/info/6b31f6ad2b2cc6cccfe7807e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Ambulatory Clinic Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69a76ff64cd1eb4bd75?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[AI + Healthcare  - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f69aa1c613142a3b5d1f?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[Enterprise Communications Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f699a1c613142a3b5d1e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Research Recruitment &amp; Community Outreach - Summer 2027 COACH Program](https://jobright.ai/jobs/info/6b31f6992b2cc6cccfe78078?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
+| ↳ | **[Enterprise Communications Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f699a1c613142a3b5d1e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Research Assistant - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f693241a73c892d47094?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Department of Pediatrics Quality Program Intern (Admin) - Summer 2027](https://jobright.ai/jobs/info/6b31f68f4eb7c84abddac51b?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Clinical Research Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68e76ff64cd1eb4bd6f?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Summer Internships in Newark, DE](https://jobright.ai/jobs/info/6b30db6f4eb7c84abddab288?utm_campaign=1057&utm_source=git)** | Newark, DE, United States | On Site | Dec 27 |
 | ↳ | **[Undergraduate Summer Internships in Coppell, TX](https://jobright.ai/jobs/info/6b12feb61d0a5ca530b3f8cc?utm_campaign=1057&utm_source=git)** | Coppell, TX, United States | On Site | Dec 27 |
 | **[HII](https://hii.com)** | **[PRODUCT TRAINER INTERN (SKILLBRIDGE)](https://jobright.ai/jobs/info/6af54c29cbd2ee75d1560a88?utm_campaign=1057&utm_source=git)** | Newport News, VA, United States | On Site | Dec 27 |
-| **[St. Paul's School](https://www.sps.edu)** | **[ASP Intern Teacher](https://jobright.ai/jobs/info/6ac8f3fad4a5a0370740fe8e?utm_campaign=1057&utm_source=git)** | Concord, NH, United States | On Site | Dec 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
