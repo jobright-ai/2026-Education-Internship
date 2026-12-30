@@ -57,6 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[AXS](https://www.axs.com/)** | **[Spring Intern, Product Knowledge (AXS)](https://jobright.ai/jobs/info/6b3532c623c9935090aeb621?utm_campaign=1057&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
+| **[Farm Bureau Financial Services](https://www.fbfs.com)** | **[Crop Insurance Intern - Summer 2027](https://jobright.ai/jobs/info/6b3532aa4c09c305ccd91809?utm_campaign=1057&utm_source=git)** | Kansas City, KS, United States | On Site | Dec 30 |
+| **[AEG](http://www.aegworldwide.com)** | **[Spring Intern, Product Knowledge (AXS)](https://jobright.ai/jobs/info/6b3530c2d57a28677af868e6?utm_campaign=1057&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
+| **[Hubbell, Roth & Clark, Inc.](http://hrcengr.com)** | **[2027 Student/Internship - Field Operations](https://jobright.ai/jobs/info/6b352d9b4c09c305ccd91670?utm_campaign=1057&utm_source=git)** | Bloomfield Hills, MI, United States | On Site | Dec 30 |
+| **[NewsBreak](http://www.newsbreak.com)** | **[Research Intern, Agent RL Training](https://jobright.ai/jobs/info/6a9eeb47dacf777321a93a86?utm_campaign=1057&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 30 |
+| **[StandardAero](http://www.standardaero.com)** | **[Technical Training Development Intern](https://jobright.ai/jobs/info/6adf90f20a4cc7090f98091a?utm_campaign=1057&utm_source=git)** | Winnipeg, MB, Canada | On Site | Dec 30 |
 | **[A Igreja de Jesus Cristo dos Santos dos Últimos Dias](https://www.churchofjesuschrist.org/)** | **[Full-Time Paid Intern - Temple Department](https://jobright.ai/jobs/info/6b35226954de026ba79fa0f3?utm_campaign=1057&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 30 |
 | **[Celestica](https://www.celestica.com)** | **[Student Intern, Communication Enablement (Business Excellence) Job Details / Celestica International LP](https://jobright.ai/jobs/info/6afac7f79f4a6de7cc397e08?utm_campaign=1057&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 30 |
 | **[Regeneron](http://www.regeneron.com)** | **[2027 Summer Intern Environment, Health & Safety Training & Analytics](https://jobright.ai/jobs/info/6afb64b67f9ead6668ea1db2?utm_campaign=1057&utm_source=git)** | Tarrytown, NY, United States | On Site | Dec 30 |
@@ -64,7 +70,7 @@ For a complete list, click the following sortable link below:
 | **[New York Institute of Finance](https://www.nyif.com/)** | **[Internship (Financial Programs)](https://jobright.ai/jobs/info/6b3503144c09c305ccd90d68?utm_campaign=1057&utm_source=git)** | New York City, NY, United States | Remote | Dec 30 |
 | **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Internship Program- Roanoke, VA 2026-27](https://jobright.ai/jobs/info/6b1b36324bab701e690ccb44?utm_campaign=1057&utm_source=git)** | Roanoke, VA, United States | On Site | Dec 30 |
 | **[CareSource](https://www.caresource.com/)** | **[2027 Summer Internship Program - Quality and Performance Outcomes](https://jobright.ai/jobs/info/6b3403727705faf5cbe8c899?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 30 |
-| **[KLA](https://www.kla.com)** | **[LKS Training Development Intern - NPI Products](https://jobright.ai/jobs/info/6b1afcac1cfd1407e7fdf9a0?utm_campaign=1057&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 30 |
+| **[KLA](https://www.kla.com)** | **[LKS Training Development Intern - NPI Products](https://jobright.ai/jobs/info/6b1acfe44bab701e690c8867?utm_campaign=1057&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 30 |
 | **[High Lantern Group](http://highlanterngroup.com)** | **[HLG 2027 Summer Associate Program: Atlanta](https://jobright.ai/jobs/info/6b34f578cf95b79b8de678dd?utm_campaign=1057&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 30 |
 | **[Big Cedar Lodge](https://bigcedar.com/)** | **[Big Cedar Lodge Internship Program](https://jobright.ai/jobs/info/6b34e574cf95b79b8de67729?utm_campaign=1057&utm_source=git)** | Ridgedale, MO, United States | On Site | Dec 30 |
 | **[HII](https://hii.com)** | **[DESIGNER SKILLBRIDGE INTERN Job Details / Huntington Ingalls](https://jobright.ai/jobs/info/6aee0a99c7498922fe0c739f?utm_campaign=1057&utm_source=git)** | Newport News, VA, United States | On Site | Dec 30 |
@@ -133,8 +139,8 @@ For a complete list, click the following sortable link below:
 | **[Boston Children's Hospital](http://www.childrenshospital.org/)** | **[Innovation Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68e4eb7c84abddac519?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | **[Kearney](https://www.kearney.com/)** | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33277fa9f16d41e71714ca?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b332769a9f16d41e71714bc?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
-| ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33277ab6ded0b229276bf3?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33275d2b2cc6cccfe7fb31?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
+| ↳ | **[Kearney Summer Associate 2027](https://jobright.ai/jobs/info/6b33277ab6ded0b229276bf3?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | ↳ | **[Kearney MBA Boot Camp Summer Associate 2027](https://jobright.ai/jobs/info/6b33275c4eb7c84abddb40ec?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 27 |
 | **[Ewing Marion Kauffman Foundation](http://kauffman.org)** | **[College Access & Completion Intern](https://jobright.ai/jobs/info/6b2426374f423626a864cbfc?utm_campaign=1057&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 27 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Full-Time Paid Intern - Temple Department](https://jobright.ai/jobs/info/6b32df7d4eb7c84abddb2f2c?utm_campaign=1057&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 27 |
@@ -151,10 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Surgical Scheduler Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f68a76ff64cd1eb4bd6a?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | ↳ | **[Clinical Research Internship - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f6854eb7c84abddac515?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 27 |
 | ↳ | **[Research Data Quality Intern - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f683a1c613142a3b5d10?utm_campaign=1057&utm_source=git)** | Brookline, MA, United States | Hybrid | Dec 27 |
-| ↳ | **[Research Fellow - Summer 2027 College COACH Program](https://jobright.ai/jobs/info/6b31f683241a73c892d4708e?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
-| ↳ | **[Undergraduate Research Assistant (ELEVATE Study) - Summer 2027 COACH](https://jobright.ai/jobs/info/6b31f6822b2cc6cccfe78068?utm_campaign=1057&utm_source=git)** | Brookline, MA, United States | On Site | Dec 27 |
-| ↳ | **[Research Intern - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f67c2b2cc6cccfe78063?utm_campaign=1057&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
-| ↳ | **[Clinical Informatics Intern  - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f67676ff64cd1eb4bd60?utm_campaign=1057&utm_source=git)** | Boston | Hybrid | Dec 27 |
-| ↳ | **[Social Media - Summer 2027 COACH College Program](https://jobright.ai/jobs/info/6b31f668253dbcd7bb02568f?utm_campaign=1057&utm_source=git)** | Boston | Hybrid | Dec 27 |
-| **[ZooTampa at Lowry Park](https://zootampa.org/)** | **[Volunteer Programs Internship Spring 2027](https://jobright.ai/jobs/info/6b31cd1c253dbcd7bb0253a5?utm_campaign=1057&utm_source=git)** | Tampa, FL, United States | On Site | Dec 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
