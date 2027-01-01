@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Mayo Clinic](https://www.mayoclinic.org)** | **[Intern Graduate - MSRF- Temporary](https://jobright.ai/jobs/info/6b37b4672b2a00ec06fcfe60?utm_campaign=1057&utm_source=git)** | Rochester, MN, United States | On Site | Jan 01 |
 | **[Cemex US](http://www.cemex.com/)** | **[PROFESSIONAL INTERNSHIP DEVELOPMENT AGGREGATES](https://jobright.ai/jobs/info/6af54856cd7be4db20d8bc39?utm_campaign=1057&utm_source=git)** | Brooksville, FL, United States | On Site | Jan 01 |
 | **[Abraxas Youth & Family Services](https://www.abraxasyfs.com)** | **[INTERN](https://jobright.ai/jobs/info/6b37946c6887318a209d31ea?utm_campaign=1057&utm_source=git)** | Highland Heights, KY, United States | On Site | Jan 01 |
 | **[Textron](http://textron.com)** | **[2027 Internship - Flight Ops (Flight Instructor)](https://jobright.ai/jobs/info/6b3758e8d5e448a481eba241?utm_campaign=1057&utm_source=git)** | Wichita, KS, United States | On Site | Jan 01 |
@@ -130,7 +131,7 @@ For a complete list, click the following sortable link below:
 | **[The Walsh Group - Walsh Construction & Archer Western](http://www.walshgroup.com/)** | **[Internship Program- Roanoke, VA 2026-27](https://jobright.ai/jobs/info/6b1b36324bab701e690ccb44?utm_campaign=1057&utm_source=git)** | Roanoke, VA, United States | On Site | Dec 30 |
 | **[NewYork-Presbyterian Hospital](https://www.nyp.org/)** | **[Summer 2027 Undergraduate Internship Program](https://jobright.ai/jobs/info/6b1b70e2fbb32daf57ac49b9?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[CareSource](https://www.caresource.com/)** | **[2027 Summer Internship Program - Quality and Performance Outcomes](https://jobright.ai/jobs/info/6b3403727705faf5cbe8c899?utm_campaign=1057&utm_source=git)** | United States | Remote | Dec 30 |
-| **[KLA](https://www.kla.com)** | **[LKS Training Development Intern - NPI Products](https://jobright.ai/jobs/info/6b1afcac1cfd1407e7fdf9a0?utm_campaign=1057&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 30 |
+| **[KLA](https://www.kla.com)** | **[LKS Training Development Intern - NPI Products](https://jobright.ai/jobs/info/6b1acfe44bab701e690c8867?utm_campaign=1057&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 30 |
 | **[High Lantern Group](http://highlanterngroup.com)** | **[HLG 2027 Summer Associate Program: Atlanta](https://jobright.ai/jobs/info/6b34f578cf95b79b8de678dd?utm_campaign=1057&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 30 |
 | **[Big Cedar Lodge](https://bigcedar.com/)** | **[Big Cedar Lodge Internship Program](https://jobright.ai/jobs/info/6b34e574cf95b79b8de67729?utm_campaign=1057&utm_source=git)** | Ridgedale, MO, United States | On Site | Dec 30 |
 | **[HII](https://hii.com)** | **[DESIGNER SKILLBRIDGE INTERN Job Details / Huntington Ingalls](https://jobright.ai/jobs/info/6aee0a99c7498922fe0c739f?utm_campaign=1057&utm_source=git)** | Newport News, VA, United States | On Site | Dec 30 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Environment for the Americas](https://environmentamericas.org)** | **[Historically Black Colleges and Universities Internship Program / Visitor Engagement Intern / Booker T. Washington National Monument](https://jobright.ai/jobs/info/6b3446b6cf95b79b8de660b1?utm_campaign=1057&utm_source=git)** | Hardy, VA, United States | On Site | Dec 29 |
 | ↳ | **[Historically Black Colleges and Universities Internship Program / Interpretation and Education Intern / Upper Delaware Scenic and Recreational River](https://jobright.ai/jobs/info/6b33fbcc7705faf5cbe8c4ef?utm_campaign=1057&utm_source=git)** | Lackawaxen, Pennsylvania, United States | On Site | Dec 29 |
 | **[Children's Healthcare of Atlanta](http://www.choa.org)** | **[Camp Program Summer Intern](https://jobright.ai/jobs/info/6b2c07063e6a59afa76cad50?utm_campaign=1057&utm_source=git)** | Bellevue, NE, United States | On Site | Dec 29 |
-| **[East Side Union High School District](https://adulteducation.esuhsd.org)** | **[Professional Expert: Student Services - Graduate Intern](https://jobright.ai/jobs/info/6b3434a37705faf5cbe8d83c?utm_campaign=1057&utm_source=git)** | Monterey, CA, United States | On Site | Dec 29 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
