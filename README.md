@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[BrilliaCore](https://www.linkedin.com/company/102371702)** | **[Trading Intern](https://jobright.ai/jobs/info/6b38bbd42b2a00ec06fd1e77?utm_campaign=1057&utm_source=git)** | Chicago, IL, United States | On Site | Jan 02 |
 | **[BioSpace](http://www.biospace.com/)** | **[Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027)](https://jobright.ai/jobs/info/6b388cef6887318a209d570d?utm_campaign=1057&utm_source=git)** | Washington, DC, United States | On Site | Jan 01 |
 | **[Oceaneering](http://www.oceaneering.com/)** | **[Test Director - SkillBridge](https://jobright.ai/jobs/info/6b38687bdc2f7ffbf87dcfa0?utm_campaign=1057&utm_source=git)** | Chesapeake, VA, United States | On Site | Jan 01 |
 | **[Jacob's Pillow Dance Festival](https://www.jacobspillow.org)** | **[Community Engagement Intern](https://jobright.ai/jobs/info/6b25b88b8c05d77f41267793?utm_campaign=1057&utm_source=git)** | Becket, Massachusetts, United States | On Site | Jan 01 |
@@ -67,7 +68,7 @@ For a complete list, click the following sortable link below:
 | **[BGE, Inc.](https://browngay.com)** | **[TAMPA - Roadway Transportation, Internship](https://jobright.ai/jobs/info/6b2545046b78cb6383703c5e?utm_campaign=1057&utm_source=git)** | Tampa, Florida, United States | On Site | Jan 01 |
 | **[Los Alamos National Laboratory](http://www.lanl.gov)** | **[PWDI Administrative Scholars Internship Program](https://jobright.ai/jobs/info/6b3816326887318a209d4cc1?utm_campaign=1057&utm_source=git)** | Los Alamos, NM, United States | Hybrid | Jan 01 |
 | **[Mission Technologies, a division of HII](https://tsd.huntingtoningalls.com/)** | **[Business or General Studies Intern - 30933](https://jobright.ai/jobs/info/6b1247cdcb4e76ecee63ee0c?utm_campaign=1057&utm_source=git)** | Annapolis Junction, MD, United States | On Site | Jan 01 |
-| **[Mayo Clinic](https://www.mayoclinic.org)** | **[Intern Graduate - MSRF- Temporary](https://jobright.ai/jobs/info/6b37b4672b2a00ec06fcfe60?utm_campaign=1057&utm_source=git)** | Rochester, MN, United States | On Site | Jan 01 |
+| **[Mayo Clinic](https://www.mayoclinic.org)** | **[Intern Graduate - MSRF- Temporary](https://jobright.ai/jobs/info/6b37c60b58d1f68124156169?utm_campaign=1057&utm_source=git)** | Rochester, MN, United States | On Site | Jan 01 |
 | **[Giorgio Armani](http://www.armani.com)** | **[Intern, Retail Training - Giorgio Armani](https://jobright.ai/jobs/info/6b1aeced5eb9f35750a984b7?utm_campaign=1057&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
 | **[Restaurant Brands International](http://rbi.com/en)** | **[RBI MBA Summer Internship Program –Toronto](https://jobright.ai/jobs/info/6aa85f6c654b2a9424cfc6f1?utm_campaign=1057&utm_source=git)** | Toronto, Ontario, Canada | On Site | Jan 01 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Management Trainee Intern Houma, LA](https://jobright.ai/jobs/info/6b1b417f1cfd1407e7fe1c6a?utm_campaign=1057&utm_source=git)** | Houma, LA, United States | On Site | Jan 01 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Digital Workplace](https://jobright.ai/jobs/info/6b1ceb41959ce4f699bfcd17?utm_campaign=1057&utm_source=git)** | Whippany, NJ, United States | On Site | Dec 30 |
 | **[SMUD](https://www.smud.org/en)** | **[2027 Summer College Internship: Learning &amp; Development Intern](https://jobright.ai/jobs/info/6b377fdf6887318a209d2ff7?utm_campaign=1057&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 30 |
 | ↳ | **[2027 Summer College Internship: Sustainable Communities Intern](https://jobright.ai/jobs/info/6b377fe34d43cd23618d0de1?utm_campaign=1057&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 30 |
-| ↳ | **[2027 Summer College Internship: Sustainable Communities Intern](https://jobright.ai/jobs/info/6b377fde2b2a00ec06fcf59e?utm_campaign=1057&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
